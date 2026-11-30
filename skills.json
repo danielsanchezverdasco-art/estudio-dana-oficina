@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-23T08:00:00+01:00",
+  "actualizado": "2026-11-30T08:00:00+01:00",
   "skills": [
     {
       "nombre": "phaser-core",
@@ -10,7 +10,8 @@
       "usos": null,
       "usadaEn": [
         "Estampida",
-        "Scribble Striker"
+        "Scribble Striker",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -29,7 +30,10 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -51,7 +55,11 @@
         "Monster Tavern",
         "Sushi Belt Frenzy",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -67,7 +75,9 @@
         "Estampida",
         "Metro Nightmare",
         "Scribble Striker",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Tritura las Pruebas",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -86,7 +96,9 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Sushi Belt Frenzy",
-        "Spot the Robot"
+        "Spot the Robot",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -103,7 +115,9 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -121,7 +135,10 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Spot the Robot"
+        "Spot the Robot",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -155,7 +172,9 @@
         "Monster Tavern",
         "Spot the Robot",
         "Quitanieves Tycoon",
-        "Traffic Chaos"
+        "Traffic Chaos",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -190,7 +209,9 @@
         "Monster Tavern",
         "Sushi Belt Frenzy",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -227,7 +248,9 @@
       "paraQue": "Animación keyframe, esquelética y morph-target, movimiento procedural y mezcla de clips en WebGL o WebGPU/TSL",
       "instalada": "2026-11-14",
       "usos": null,
-      "usadaEn": [],
+      "usadaEn": [
+        "Stilt Walk"
+      ],
       "estado": "activa",
       "sustituidaPor": null
     },
@@ -240,7 +263,9 @@
       "usos": null,
       "usadaEn": [
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -254,7 +279,11 @@
       "usos": null,
       "usadaEn": [
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -266,7 +295,10 @@
       "paraQue": "Crear geometría three.js: formas, texto 3D, buffers de vértices, instancing, batching y nubes de puntos",
       "instalada": "2026-11-14",
       "usos": null,
-      "usadaEn": [],
+      "usadaEn": [
+        "Tritura las Pruebas",
+        "El Tasador"
+      ],
       "estado": "activa",
       "sustituidaPor": null
     },
@@ -278,7 +310,10 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -291,7 +326,11 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -304,7 +343,10 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -317,7 +359,11 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -330,7 +376,8 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -343,7 +390,8 @@
       "instalada": "2026-11-14",
       "usos": null,
       "usadaEn": [
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -379,7 +427,11 @@
       "usos": null,
       "usadaEn": [
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Stilt Walk"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -396,7 +448,9 @@
         "Moving Mayhem (Mudanza)",
         "Scribble Striker",
         "Quitanieves Monstruo",
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -412,7 +466,9 @@
         "Moving Mayhem (Mudanza)",
         "Scribble Striker",
         "Quitanieves Monstruo",
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -427,7 +483,8 @@
       "usadaEn": [
         "Moving Mayhem (Mudanza)",
         "Scribble Striker",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -444,7 +501,9 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -460,7 +519,9 @@
         "Metro Nightmare",
         "Scribble Striker",
         "Quitanieves Monstruo",
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -490,7 +551,9 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -671,7 +734,11 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Spot the Robot"
+        "Spot the Robot",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -688,7 +755,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -705,7 +775,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Sushi Belt Frenzy",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -721,7 +794,11 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador",
+        "Gloom Crown Arena"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -745,7 +822,8 @@
       "instalada": "2026-11-15",
       "usos": null,
       "usadaEn": [
-        "Scribble Striker"
+        "Scribble Striker",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -776,7 +854,10 @@
         "Monster Tavern",
         "Sushi Belt Frenzy",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -792,7 +873,10 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Spot the Robot"
+        "Spot the Robot",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -809,7 +893,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -825,7 +912,10 @@
         "Scribble Striker",
         "Quitanieves Monstruo",
         "Monster Tavern",
-        "Spot the Robot"
+        "Spot the Robot",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -842,7 +932,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -860,7 +953,8 @@
         "Monster Tavern",
         "Sushi Belt Frenzy",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -889,7 +983,8 @@
       "usos": null,
       "usadaEn": [
         "Scribble Striker",
-        "Sushi Belt Frenzy"
+        "Sushi Belt Frenzy",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -903,7 +998,8 @@
       "usos": null,
       "usadaEn": [
         "Scribble Striker",
-        "Traffic Chaos"
+        "Traffic Chaos",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -920,7 +1016,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -937,7 +1036,10 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Spot the Robot",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas",
+        "El Tasador"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -955,7 +1057,8 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Sushi Belt Frenzy",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -983,7 +1086,8 @@
         "Quitanieves Monstruo",
         "Monster Tavern",
         "Sushi Belt Frenzy",
-        "Quitanieves Tycoon"
+        "Quitanieves Tycoon",
+        "Duelo de Arqueros"
       ],
       "estado": "activa",
       "sustituidaPor": null
@@ -1035,7 +1139,9 @@
       "usadaEn": [
         "Scribble Striker",
         "Quitanieves Monstruo",
-        "Monster Tavern"
+        "Monster Tavern",
+        "Duelo de Arqueros",
+        "Tritura las Pruebas"
       ],
       "estado": "activa",
       "sustituidaPor": null
