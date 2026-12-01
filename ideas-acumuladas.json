@@ -175,7 +175,46 @@
     "https://playgama.com/search?q=mahjong",
     "https://www.gamequarium.org/perfect-shift-for-pc/",
     "https://www.appbrain.com/app/hill-climber-offroad-car-race/com.nevronus.hillclimb",
-    "https://www.appbrain.com/appstore/rv-camper-journey-to-the-top/ios-6755877370"
+    "https://www.appbrain.com/appstore/rv-camper-journey-to-the-top/ios-6755877370",
+    "https://icartic.medium.com/review-of-rev-and-download-chart-3-games-and-1-genre-to-track-in-nov-f59325f711c9",
+    "https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-c29",
+    "https://www.appbrain.com/stats/google-play-rankings/top_new_free/puzzle/es",
+    "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/es",
+    "https://appinsider.io/apps/sort-streak-color-puzzle-6812166638",
+    "https://www.cnn.com/2026/11/20/media/gta-vi-launch-sales-numbers?cid=external-feeds_iluminar_meta",
+    "https://www.appbrain.com/app/merge-garage/com.dolyplay.merge.truck",
+    "http://play.google.com/store/apps/details?id=com.orynex.ringtwist",
+    "https://www.appbrain.com/app/meowdoku-cat-sudoku/com.grove42.meowdoku",
+    "https://purrdoku-cat-sudoku-puzzle.en.softonic.com/android",
+    "https://www.appbrain.com/app/forgotten-found-merge-shop/com.forgottenandfound",
+    "https://playgama.com/search?q=police%20chase",
+    "https://playgama.com/search?q=ring",
+    "https://mobilegamer.biz/data-digest-learnings-tops-ad-charts-savvys-6bn-moonton-deal-decas-4-5m-buy-more/",
+    "https://mobilegamer.biz/data-digest-pixel-flow-monster-hunter-octobers-top-games-nintendo-numbers-more/",
+    "https://mobilegamer.biz/rockstars-mobile-gta-games-pass-95m-as-free-to-play-contenders-emerge/",
+    "https://mobilegamer.biz/rockstars-mobile-downloads-more-than-quadrupled-thanks-to-gta-vi/",
+    "https://www.brief.news/gaming/2026/11/27/chatgpt-leads-app-downloads?briefFormat=TopStories&categories=Science&categories=World&categories=US&categories=AI&categories=Gaming&categories=Tech&categories=Financial+Markets&categories=Space&source=%2Fgaming&utm_source=category-page&utm_medium=web",
+    "https://apptrack.ninja/blog/new-games-us-app-store-top-charts-november-2026",
+    "https://www.brief.news/mobile-gaming-eec1bdf0-809d-11ef-9d4b-61ff4b629db2/2026/11/27/eight-mobile-games-launch-worldwide?briefFormat=TopStories&categories=Science&categories=World&categories=US&categories=AI&categories=Gaming&categories=Tech&categories=Financial+Markets&categories=Space&source=%2Fgaming&utm_source=category-page&utm_medium=web",
+    "https://en.wikipedia.org/wiki/The_Exit_8",
+    "https://activeplayer.io/the-exit-8-mobile/",
+    "https://play.google.com/store/apps/details?id=com.TrickStArStudio.AnomalyNightMuseum&hl=en&gl=ws",
+    "https://Www.appbrain.com/appstore/anomaly-spot-whats-wrong/ios-6802215928",
+    "https://playgama.com/search?q=tank",
+    "https://playgama.com/search?q=hide%20and%20seek",
+    "https://playgama.com/search?q=doodle",
+    "https://playgama.com/search?q=tidy",
+    "https://playgama.com/search?q=bowling",
+    "https://playgama.com/search?q=golf",
+    "https://playgama.com/search?q=airport",
+    "https://playgama.com/search?q=rhythm",
+    "https://playgama.com/search?q=zombie",
+    "https://playgama.com/search?q=santa",
+    "https://playgama.com/search?q=heist",
+    "https://playgama.com/search?q=detective",
+    "https://playgama.com/search?q=anomaly",
+    "https://playgama.com/search?q=spot%20the%20difference",
+    "https://playgama.com/search?q=triple%20match"
   ],
   "aptas": [
     {
@@ -2031,6 +2070,205 @@
       "elegida": false,
       "origen": "Investigación diaria 24/11/2026 08:00",
       "motivo": "APTA pero con riesgo físico: hueco vacío en Playgama y conducción en breakout; la física hay que ajustarla bien en un día."
+    },
+    {
+      "id": "sudoku-gatuno",
+      "titulo": "Sudoku Gatuno",
+      "tituloEN": "The Cats' Sudoku",
+      "genero": "Lógica / sudoku exprés",
+      "gancho": "El sudoku de siempre, pero con caras de gato en vez de números: completa la fila, la columna y la caja en tableros de 4x4 y 6x6 en menos de un minuto.",
+      "porQueFunciona": "El sudoku con gatos es el breakout de octubre: Meowdoku (Learnings) entró 4.º en descargas mundiales. En Playgama no hay NINGÚN sudoku: hueco total en nuestra plataforma.",
+      "datos": [
+        {
+          "dato": "Meowdoku: Brain Puzzle Games (Learnings): 17,2 M de instalaciones en octubre de 2026, +50 % intermensual, 4.º en descargas mundiales",
+          "fuente": "https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-c29"
+        },
+        {
+          "dato": "Nemu: Cat Sudoku Logic Puzzles: n.º 10 en nuevos puzles gratis de Google Play España (25/11/2026)",
+          "fuente": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/puzzle/es"
+        },
+        {
+          "dato": "Playgama: la búsqueda de \"sudoku\" no devuelve ningún juego (25/11/2026)",
+          "fuente": "https://playgama.com/search?q=sudoku"
+        },
+        {
+          "dato": "Los clones pequeños del mismo tema (PurrDoKu, Catdoku, Meow Sudoku) confirman la demanda pero no despegan: el hueco está en hacerlo rápido y para Playables, no en otra app de 9x9",
+          "fuente": "https://purrdoku-cat-sudoku-puzzle.en.softonic.com/android"
+        }
+      ],
+      "analisis": {
+        "tendencias": "AppMagic octubre 2026: Meowdoku 4.º en descargas mundiales (17,2 M). En España, Nemu entra en el top 10 de puzles nuevos. El tema gatos + lógica está caliente; el sudoku clásico no.",
+        "hypercasualQueFunciona": "Puzles de lógica cortos y diarios; Sort Streak (100.000+ descargas/día, breakout noviembre) muestra que el público de puzles quiere rachas y sesiones cortas.",
+        "fuentesHypercasual": [
+          "https://appinsider.io/apps/sort-streak-color-puzzle-6812166638"
+        ],
+        "competencia": "Nula en Playgama (cero resultados para \"sudoku\"). En móvil hay muchos clones pequeños de sudoku con gatos, pero ninguno es el Meowdoku de Learnings; nuestro giro es el formato exprés 4x4/6x6 de 60 segundos con reto diario, no el 9x9 clásico.",
+        "viabilidad": "Alta: generador de sudoku 4x4/6x6 trivial frente al 9x9; gatos como fichas (sin números, menos intimidante); reto diario y colección de gatos. Riesgo: que el jugador que no conoce el sudoku no lo entienda en 3 s. Mitigación: primer tablero 4x4 casi resuelto con la mano oficial y gatos que maúllan al colocar bien.",
+        "potencialViral": "Medio: los gatos tiran en Shorts, pero el sudoku no es espectacular. El momento grabable es el \"¡lo resolví en 20 segundos!\" con el gato celebrando.",
+        "se_entiende_3s_sin_texto": "A medias: quien conoce el sudoku lo entiende al instante (gato en cada fila/columna/caja); quien no, necesita el tutorial del primer nivel.",
+        "adictivo": "Racha diaria, colección de gatos desbloqueables y tableros cada vez más grandes (4x4 → 6x6 → 9x9).",
+        "monetizacion": "Anuncio entre tableros. Anuncio con recompensa: una pista o un gato nuevo."
+      },
+      "puntuacion": {
+        "tendencia": 5,
+        "competencia": 5,
+        "viabilidad1Dia": 4,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 26,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "nula en Playgama",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Tableros de 30-90 s (4x4/6x6) con reto diario. Tiempo real: sin datos.",
+      "conclusion": "APTA: hueco total en Playgama y género en breakout mundial. El riesgo es la comprensión en 3 s; se mitiga con 4x4 y tutorial con mano.",
+      "nombre": "Sudoku Gatuno",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00",
+      "motivo": "APTA: hueco total en Playgama (cero sudokus) y Meowdoku 4.º en descargas mundiales con 17,2 M de instalaciones en octubre."
+    },
+    {
+      "id": "fusiona-la-libreria",
+      "titulo": "Fusiona la Librería",
+      "tituloEN": "Merge Bookshop: Restore & Read",
+      "genero": "Merge y restauración",
+      "gancho": "Fusiona libros, tazas y lámparas para servir pedidos de lectores y devolverle la vida a la librería de la abuela, estantería a estantería.",
+      "porQueFunciona": "El merge es el género n.º 1 de Playgama en noviembre (Piece of Cake) y Gossip Harbor factura 74 M$/mes. El tema librería no lo tiene nadie: el merge de taller está pillado por un juego llamado literalmente Merge Garage.",
+      "datos": [
+        {
+          "dato": "Piece of Cake: Merge & Bake: n.º 1 en tendencias de Playgama (noviembre de 2026)",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Gossip Harbor: 74 M$ en octubre de 2026 (+6 % intermensual), 3.º en ingresos mundiales",
+          "fuente": "https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-c29"
+        },
+        {
+          "dato": "Tasty Travels: Merge Game: n.º 6 en ingresos de juegos casuales en Google Play EE. UU.",
+          "fuente": "https://www.appbrain.com/stats/google-play-rankings/top_grossing/casual/us"
+        },
+        {
+          "dato": "Snowpine Lane: Merge & Story: n.º 2 en nuevos juegos casuales gratis de Google Play España; Treasure Rush: Merge to Rich: n.º 9 en puzles nuevos España",
+          "fuente": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/es"
+        },
+        {
+          "dato": "No existe ningún juego \"Merge Bookshop\": lo más cercano es Forgotten & Found: Merge Shop (tienda de antigüedades, 54 instalaciones, nicho)",
+          "fuente": "https://www.appbrain.com/app/forgotten-found-merge-shop/com.forgottenandfound"
+        }
+      ],
+      "analisis": {
+        "tendencias": "El merge domina: n.º 1 en Playgama, top de ingresos en EE. UU. y top de novedades en España. El género no es una moda de una semana, es el formato que más factura en casual.",
+        "hypercasualQueFunciona": "Merge + meta de restauración (local que se arregla con las monedas) es la fórmula de Piece of Cake y Gossip Harbor.",
+        "fuentesHypercasual": [
+          "https://gamedevreports.substack.com/p/appmagic-top-mobile-games-by-revenue-c29"
+        ],
+        "competencia": "Media-alta en el género, baja en el tema: café, taller, granja, juguetes y viajes están pillados; librería no. El título en inglés está libre y no choca con ningún juego conocido.",
+        "viabilidad": "Media-alta: tablero de merge 7x9 con cadenas de libros/objetos, pedidos de clientes y restauración por fases. Más contenido que un arcade puro; en un día sale con cadenas procedurales y 1 librería, sin historia larga.",
+        "potencialViral": "Medio: el momento \"la estantería vuelve a la vida\" es satisfactorio pero poco espectacular en vídeo.",
+        "se_entiende_3s_sin_texto": "Sí: dos libros iguales se juntan y sale uno mejor; el pedido del cliente muestra lo que quiere.",
+        "adictivo": "Merge + restauración visible: cada pedido repara un rincón de la librería; colección de libros raros y clientes habituales.",
+        "monetizacion": "Anuncio entre pedidos. Anuncio con recompensa: energía extra o un objeto raro."
+      },
+      "puntuacion": {
+        "tendencia": 5,
+        "competencia": 4,
+        "viabilidad1Dia": 4,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 4,
+        "adiccion": 5,
+        "monetizacion": 4,
+        "total": 29,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "media-alta en género, baja en tema",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Pedidos encadenados de 1-2 min; la restauración invita a sesiones largas. Tiempo real: sin datos.",
+      "conclusion": "APTA: el género que más factura, con un tema libre. Primera idea de merge de la lista; el taller se descartó porque ya existe un Merge Garage idéntico.",
+      "nombre": "Fusiona la Librería",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00",
+      "motivo": "APTA: merge n.º 1 en Playgama y 74 M$/mes de Gossip Harbor, con tema librería libre (el taller está pillado)."
+    },
+    {
+      "id": "anomalia-que-esta-mal",
+      "titulo": "¿Qué Está Mal?",
+      "tituloEN": "What's Wrong? Spot the Anomaly",
+      "genero": "Observación / encuentra la anomalía",
+      "gancho": "Una foto normal… o no: algo en ella es imposible. Tócalo antes de que se acabe el tiempo y demuestra que nada se te escapa.",
+      "porQueFunciona": "The Exit 8 convirtió «¿ves lo que está mal?» en un fenómeno (más de 3 M de descargas, película en 2025-2026) y en Playgama solo hay 2 juegos de anomalías, ninguno con el formato de una sola foto: aquí no hay segunda imagen con la que comparar, solo tu ojo.",
+      "datos": [
+        {
+          "dato": "The Exit 8: más de 3 M de descargas; película en Japón (29/08/2025) y EE. UU. (10/04/2026)",
+          "fuente": "https://en.wikipedia.org/wiki/The_Exit_8"
+        },
+        {
+          "dato": "The Exit 8 en móvil es flojo: 10.000+ descargas en Google Play, nota 2,6/5, y unos 236 jugadores activos mensuales en octubre de 2026 (-6,3 %)",
+          "fuente": "https://activeplayer.io/the-exit-8-mobile/"
+        },
+        {
+          "dato": "AnomalyNightMuseum (1/10/2026): tercera entrega de la serie de anomalías inspirada en The Exit 8; más de 40 tipos de anomalías; gratis, sin compras",
+          "fuente": "https://play.google.com/store/apps/details?id=com.TrickStArStudio.AnomalyNightMuseum&hl=en&gl=ws"
+        },
+        {
+          "dato": "Anomaly - Spot What's Wrong (iOS, agosto 2026): «una foto que parece normal... sin segunda imagen con la que comparar»; 5 niveles al día; aún sin valoraciones",
+          "fuente": "https://Www.appbrain.com/appstore/anomaly-spot-whats-wrong/ios-6802215928"
+        },
+        {
+          "dato": "Playgama (01/12/2026): la búsqueda de «anomaly» devuelve solo 2 juegos (Animal Hospital Anomaly y Scary Shawarma Kiosk: The Anomaly), ambos 3D tipo walking-sim, no el formato de una foto",
+          "fuente": "https://playgama.com/search?q=anomaly"
+        },
+        {
+          "dato": "Playgama (01/12/2026): «spot the difference» tiene 6 juegos, pero todos comparan DOS imágenes; la anomalía en UNA foto es otra mecánica",
+          "fuente": "https://playgama.com/search?q=spot%20the%20difference"
+        }
+      ],
+      "analisis": {
+        "tendencias": "The Exit 8 es un fenómeno 2023-2025 (3 M+ descargas, película), pero en móvil 2026 la señal es tibia: el port tiene 10.000+ descargas y jugadores en caída. El formato «una foto, ¿qué está mal?» vive más en Shorts/TikTok que en los charts; el clon indie Anomaly 8 se actualizó el 19/11/2026.",
+        "hypercasualQueFunciona": "Observación en sesiones cortas con reto diario: el referente de App Store (Anomaly - Spot What's Wrong) da 5 niveles al día de ~3 minutos y puntúa precisión; AnomalyNightMuseum usa 40+ anomalías aleatorias para rejugabilidad infinita.",
+        "fuentesHypercasual": [
+          "https://Www.appbrain.com/appstore/anomaly-spot-whats-wrong/ios-6802215928",
+          "https://play.google.com/store/apps/details?id=com.TrickStArStudio.AnomalyNightMuseum&hl=en&gl=ws"
+        ],
+        "competencia": "Casi nula en Playgama en el formato de una foto: 2 juegos de anomalías (3D, otro formato) y 6 de «spot the difference» (dos imágenes, otra mecánica). En móvil hay clones pequeños (Anomaly 8, Anomaly - Spot What's Wrong) sin tracción; el hueco es hacerlo rápido y para Playables, con escenas cómicas y cotidianas, no de terror.",
+        "viabilidad": "Alta: escenas estáticas con variantes de anomalía generadas por código (mover, girar, recolorear o duplicar un objeto); sin 3D ni movimiento de cámara. Riesgo: el arte por escena (hacen falta muchas escenas distintas). Mitigación: una plantilla de escena con 10+ anomalías cada una y reto diario.",
+        "potencialViral": "Alto: «¿ves lo que está mal?» es un gancho clásico de Shorts/TikTok (la gracia es que el espectador lo busca antes que el jugador). El momento grabable es el fallo por un detalle absurdo (un reloj con 13 horas, un gato con 5 patas).",
+        "se_entiende_3s_sin_texto": "A medias: el verbo (toca lo que está mal) se entiende al instante, pero el concepto de «anomalía» necesita un primer nivel con una anomalía obvia y la mano oficial. No es tan inmediato como tocar un color.",
+        "adictivo": "Reto diario de 5 niveles, precisión como puntuación y colección de escenas; las anomalías aleatorias hacen que cada pasada sea distinta.",
+        "monetizacion": "Anuncio entre escenas. Anuncio con recompensa: una pista (resalta la zona) o saltar una escena."
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 5,
+        "viabilidad1Dia": 4,
+        "potencialViral": 4,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 25,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "casi nula en Playgama (2 juegos, otro formato)",
+      "potencialViral": 4,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Escenas de 30-60 s; 5 niveles diarios + modo infinito. Tiempo real: sin datos.",
+      "conclusion": "APTA: hueco casi total en Playgama en el formato de una sola foto y gancho «¿ves lo que está mal?» probado por The Exit 8. El riesgo es la señal de tendencia tibia en móvil; se mitiga con escenas cómicas y cotidianas (no terror) y reto diario.",
+      "nombre": "¿Qué Está Mal?",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "APTA: hueco casi total en Playgama (2 juegos de anomalías, otro formato) y gancho «¿ves lo que está mal?» probado por The Exit 8 (3 M+ descargas)."
     }
   ],
   "noAptas": [
@@ -6620,7 +6858,711 @@
       "competenciaNivel": "media",
       "conclusion": "NO APTA: 20/35, por debajo del corte: sandbox sin niveles ni estado de fallo (misma objeción que Explota Burbujas ASMR); no llega a 5:00 por sesión ni deja sitio a anuncios.",
       "motivo": "NO APTA: 20/35, por debajo del corte: sandbox sin niveles ni estado de fallo (misma objeción que Explota Burbujas ASMR); no llega a 5:00 por sesión ni deja sitio a anuncios."
+    },
+    {
+      "id": "anillos-giratorios",
+      "titulo": "Anillos Giratorios",
+      "tituloEN": "Ring Twist (título pillado)",
+      "genero": "Puzle de anillos",
+      "gancho": "Gira anillos entrelazados hasta alinear sus huecos y liberarlos uno a uno.",
+      "porQueFunciona": "Rotate Rings fue el mayor escalador de octubre (12,6 M de instalaciones, del puesto 199 al 8).",
+      "datos": [
+        {
+          "dato": "Rotate Rings (Nebula Studio): 12,6 M de instalaciones en octubre de 2026, subió 191 puestos hasta el 8.º en descargas",
+          "fuente": "https://icartic.medium.com/review-of-rev-and-download-chart-3-games-and-1-genre-to-track-in-nov-f59325f711c9"
+        },
+        {
+          "dato": "En noviembre salieron 6+ clones del mismo mecanismo: Twist Rings, Ringotate: Twist & Drop, Twisted Turns, Ring Twist: Untangle Puzzle, Rotate Rings: Twist & Unlock",
+          "fuente": "http://play.google.com/store/apps/details?id=com.orynex.ringtwist"
+        },
+        {
+          "dato": "Playgama ya tiene \"Rotate Rings\" y \"Spin the Rings\" en su catálogo",
+          "fuente": "https://playgama.com/search?q=ring"
+        },
+        {
+          "dato": "Circle Release: Ring Puzzle: n.º 3 en puzles nuevos gratis de Google Play España (240.000 instalaciones)",
+          "fuente": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/puzzle/es"
+        }
+      ],
+      "competencia": "alta: saturado en noviembre, con el original ya en Playgama.",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Niveles.",
+      "elegida": false,
+      "motivoRechazo": "Saturado en noviembre: el mecanismo (girar anillos para alinear huecos) tiene 6+ clones nuevos y el original ya está en Playgama; el título en inglés también está pillado. Sin giro nuevo, sería un clon más.",
+      "nombre": "Anillos Giratorios",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "no apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00"
+    },
+    {
+      "id": "atasco-de-buses",
+      "titulo": "Atasco de Buses",
+      "tituloEN": "Bus Jam (saturado en Playgama)",
+      "genero": "Puzle de ordenar / atasco",
+      "gancho": "Ordena a los pasajeros por color en su autobús y desatasca la parada.",
+      "porQueFunciona": "Bus Fever Party! es 6.º en descargas mundiales de octubre con 15,3 M de instalaciones.",
+      "datos": [
+        {
+          "dato": "Bus Fever Party!: 6.º en descargas mundiales en octubre de 2026, 15,3 M de instalaciones",
+          "fuente": "https://icartic.medium.com/review-of-rev-and-download-chart-3-games-and-1-genre-to-track-in-nov-f59325f711c9"
+        },
+        {
+          "dato": "Playgama ya lista: Bus Jam - Sort Escape, Bus Color Jam, Bus Jam Party, Bus Yard: Color Rush, All Aboard: Bus Puzzle y Bus Jam Game 3D",
+          "fuente": "https://playgama.com/search?q=bus"
+        }
+      ],
+      "competencia": "alta en Playgama: media docena de juegos de atasco de buses.",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Niveles.",
+      "elegida": false,
+      "motivoRechazo": "Saturado en nuestra plataforma: aunque en móvil tira (15,3 M), Playgama ya tiene 6 juegos de atasco de buses. Sin hueco, no se añade.",
+      "nombre": "Atasco de Buses",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "no apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00"
+    },
+    {
+      "id": "fuga-en-la-ciudad",
+      "titulo": "Fuga en la Ciudad",
+      "tituloEN": "City Getaway Chase",
+      "genero": "Arcade de persecución",
+      "gancho": "Esquiva el tráfico y a la policía en una persecución vista desde arriba, con la ciudad de neón de fondo.",
+      "porQueFunciona": "GTA VI acaba de romper todos los récords: 3.790 M$ en el primer día, 32,5 M de copias en preventa.",
+      "datos": [
+        {
+          "dato": "GTA VI: 3.790 M$ en ventas el primer día (19/11/2026), 32,5 M de copias en preventa, 99 en Metacritic; el mayor lanzamiento de la historia del entretenimiento",
+          "fuente": "https://www.cnn.com/2026/11/20/media/gta-vi-launch-sales-numbers?cid=external-feeds_iluminar_meta"
+        },
+        {
+          "dato": "Playgama: la búsqueda de \"police chase\" devuelve unos 30 juegos (Police Chase Simulator, Car vs Cop, Extreme Police Chase, Crime and Vice City Police...)",
+          "fuente": "https://playgama.com/search?q=police%20chase"
+        }
+      ],
+      "competencia": "alta en Playgama: unos 30 juegos de persecución policial.",
+      "potencialViral": 4,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Persecuciones de 60-90 s.",
+      "elegida": false,
+      "motivoRechazo": "El tirón de GTA VI es real pero no es nuestro público (GTA es para mayores de 18) y Playgama ya tiene unos 30 juegos de persecución policial; además el tema de delincuencia es arriesgado para las normas de Playables. No se añade.",
+      "nombre": "Fuga en la Ciudad",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "no apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00"
+    },
+    {
+      "id": "fusiona-el-taller",
+      "titulo": "Fusiona el Taller",
+      "tituloEN": "Merge Garage (título y concepto pillados)",
+      "genero": "Merge y restauración",
+      "gancho": "Fusiona piezas para reparar coches destrozados y devolverle la vida al taller.",
+      "porQueFunciona": "El merge es el género n.º 1 de Playgama y el taller es el tema de Daniel (mecánico).",
+      "datos": [
+        {
+          "dato": "\"Merge Garage\" (Dolyplay Games) salió en noviembre de 2026 con el concepto exacto: fusionar piezas, restaurar coches destrozados y personalizarlos",
+          "fuente": "https://www.appbrain.com/app/merge-garage/com.dolyplay.merge.truck"
+        },
+        {
+          "dato": "Mechanic Town: Merge & Garage: fusionar herramientas oxidadas y restaurar coches clásicos; Merge Motors y Garage Merge Tycoon cubren lo mismo",
+          "fuente": "https://www.voyagehargame.com/"
+        }
+      ],
+      "competencia": "alta: el concepto exacto ya existe con el mismo título.",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Pedidos.",
+      "elegida": false,
+      "motivoRechazo": "El concepto y el título ya existen tal cual (Merge Garage, noviembre 2026). El género merge sobrevive con otro tema: ver \"Fusiona la Librería\".",
+      "nombre": "Fusiona el Taller",
+      "fecha": "2026-11-25",
+      "nueva": true,
+      "estado": "no apta",
+      "viralUrgente": false,
+      "origen": "Investigación diaria 25/11/2026 08:00"
+    },
+    {
+      "id": "tanques-artilleria",
+      "titulo": "Cañonero de Tanques",
+      "tituloEN": "Tank Artillery Duel",
+      "genero": "Artillería / física",
+      "gancho": "Ajusta el ángulo y la potencia y vuela el tanque rival de un solo disparo.",
+      "porQueFunciona": "Tank Busters (SayGames) entró en el top 100 gratis de EE. UU. en noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Tank Busters: Cannon Battle (SayGames, 17/11): n.º 45 en el top gratis de EE. UU. el 22/11, y se mantiene n.º 45",
+          "fuente": "https://apptrack.ninja/blog/new-games-us-app-store-top-charts-november-2026"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 15+ juegos de tanques, incluidos Tank Stars (el duelo de artillería de un toque), Tank Arena, Tank Battle Classic, Tank Fury, Tank Smash, Tank Rampage, Defender: Tanks Merge y Merge Tanks City",
+          "fuente": "https://playgama.com/search?q=tank"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Saturado en Playgama: 15+ juegos de tanques y Tank Stars ya es el duelo de artillería de un toque.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 22,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Saturado en Playgama: 15+ juegos de tanques y Tank Stars ya es el duelo de artillería de un toque.",
+      "conclusion": "NO APTA: Saturado en Playgama: 15+ juegos de tanques y Tank Stars ya es el duelo de artillería de un toque.",
+      "nombre": "Cañonero de Tanques",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Saturado en Playgama: 15+ juegos de tanques y Tank Stars ya es el duelo de artillería de un toque."
+    },
+    {
+      "id": "escondite-scram",
+      "titulo": "Escondite Total: ¡Que No Te Pillen!",
+      "tituloEN": "Hide and Seek Rush",
+      "genero": "Escondite / persecución",
+      "gancho": "Escóndete como un objeto y que no te encuentre el buscador.",
+      "porQueFunciona": "SCRAM: Hide and Seek llegó al n.º 45 del top gratis de EE. UU. en noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "SCRAM: Hide and Seek (Moveera, 30/10): n.º 45 en el top gratis de EE. UU. el 15/11",
+          "fuente": "https://apptrack.ninja/blog/new-games-us-app-store-top-charts-november-2026"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 20+ juegos de objetos ocultos y 3 de escondite (Hide and seek chameleon, Hide and Seek: Transform Props, Hide and Seek: +1 Clicker)",
+          "fuente": "https://playgama.com/search?q=hide%20and%20seek"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Saturado: 20+ objetos ocultos y 3 de escondite cubren el tema; el multijugador del original no se hace en un día.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 3,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 20,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Saturado: 20+ objetos ocultos y 3 de escondite cubren el tema; el multijugador del original no se hace en un día.",
+      "conclusion": "NO APTA: Saturado: 20+ objetos ocultos y 3 de escondite cubren el tema; el multijugador del original no se hace en un día.",
+      "nombre": "Escondite Total: ¡Que No Te Pillen!",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Saturado: 20+ objetos ocultos y 3 de escondite cubren el tema; el multijugador del original no se hace en un día."
+    },
+    {
+      "id": "ordena-tidy",
+      "titulo": "Ordena y Relájate",
+      "tituloEN": "Tidy Up! Organize It",
+      "genero": "Ordenar / ASMR",
+      "gancho": "Recoge el caos de la habitación y deja cada cosa en su sitio.",
+      "porQueFunciona": "Tidy Everything! (#71) y Tidy Room! (#75) entraron en el top 100 gratis de EE. UU. en noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Tidy Everything! (SayGames, 2/11): n.º 71 en el top gratis de EE. UU. el 18/11; Tidy Room! (Circle Games, 18/11): n.º 75 el 22/11",
+          "fuente": "https://apptrack.ninja/blog/new-games-us-app-store-top-charts-november-2026"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 6+ juegos de ordenar (Pretty Tidy, Tidy Up the Dollhouse, Tidy Up - Satisfeel ASMR, Tidy Up Before They're Back!, Tidy Up & Win Her Heart!, Tidy Bot)",
+          "fuente": "https://playgama.com/search?q=tidy"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Playgama ya tiene 6+ juegos de ordenar; el género lo cubre Colada Caótica, ya en cola.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 2,
+        "monetizacion": 3,
+        "total": 20,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Playgama ya tiene 6+ juegos de ordenar; el género lo cubre Colada Caótica, ya en cola.",
+      "conclusion": "NO APTA: Playgama ya tiene 6+ juegos de ordenar; el género lo cubre Colada Caótica, ya en cola.",
+      "nombre": "Ordena y Relájate",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Playgama ya tiene 6+ juegos de ordenar; el género lo cubre Colada Caótica, ya en cola."
+    },
+    {
+      "id": "doodle-fisica",
+      "titulo": "Doodle: Dibuja y Resuelve",
+      "tituloEN": "Doodle Physics Draw",
+      "genero": "Dibujo / física",
+      "gancho": "Dibuja la pieza que falta y deja que la física haga el resto.",
+      "porQueFunciona": "Doodle, Please! es uno de los mejores juegos nuevos de noviembre (Metro UK): puzles de física con estética de papel cuadriculado.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Doodle, Please!: puzles de física con estética dibujada a mano en papel cuadriculado, entre los mejores juegos nuevos de noviembre de 2026 (Metro UK)",
+          "fuente": "https://brifing.si/s/182b3c65-5eac-4334-895c-fbf51de472c0"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 10+ juegos de dibujo (Doodle Draw, Doodle Guard: Draw to Save, Doodle Defense, Doodle Car, Save The Pets: Draw to Save...)",
+          "fuente": "https://playgama.com/search?q=doodle"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Doble bloqueo: 10+ juegos de dibujo en Playgama y 2 de dibujo-física ya en nuestra cola (Puente del Repartidor, Dibuja las Piernas).",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 1,
+        "viabilidad1Dia": 3,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 19,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Doble bloqueo: 10+ juegos de dibujo en Playgama y 2 de dibujo-física ya en nuestra cola (Puente del Repartidor, Dibuja las Piernas).",
+      "conclusion": "NO APTA: Doble bloqueo: 10+ juegos de dibujo en Playgama y 2 de dibujo-física ya en nuestra cola (Puente del Repartidor, Dibuja las Piernas).",
+      "nombre": "Doodle: Dibuja y Resuelve",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Doble bloqueo: 10+ juegos de dibujo en Playgama y 2 de dibujo-física ya en nuestra cola (Puente del Repartidor, Dibuja las Piernas)."
+    },
+    {
+      "id": "atraco-gta-vi",
+      "titulo": "Atraco en Vice City",
+      "tituloEN": "Vice City Heist",
+      "genero": "Atraco / huida",
+      "gancho": "Entra, coge el botín y escapa de la policía por las calles de neón.",
+      "porQueFunciona": "GTA VI salió el 19/11: las descargas de los GTA de móvil se cuadruplicaron y BayDay.io es n.º 4 en tendencias de Playgama.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "GTA VI (19/11): las descargas de los GTA de móvil pasaron de 90.000-140.000/día a más de 600.000/día el fin de semana del lanzamiento; Vice City, 1,8 M de descargas en 30 días",
+          "fuente": "https://mobilegamer.biz/rockstars-mobile-downloads-more-than-quadrupled-thanks-to-gta-vi/"
+        },
+        {
+          "dato": "BayDay.io: n.º 4 en tendencias de Playgama (diciembre 2026), mundo abierto 3D con atracos y persecuciones",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 8+ juegos de atracos (Heist Crew, Heist Idle, Heist Escape: City Lockdown, Heist Drift, Piggy Heist, Egg Heist Tower, Yoink! Brainrot Heist)",
+          "fuente": "https://playgama.com/search?q=heist"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "La ola es real pero el hueco no existe: 8+ atracos en Playgama y el tema de delincuencia es arriesgado para Playables; un atraco con ciudad no se hace en un día en 2D.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 5,
+        "competencia": 1,
+        "viabilidad1Dia": 2,
+        "potencialViral": 4,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 21,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 4,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "La ola es real pero el hueco no existe: 8+ atracos en Playgama y el tema de delincuencia es arriesgado para Playables; un atraco con ciudad no se hace en un día en 2D.",
+      "conclusion": "NO APTA: La ola es real pero el hueco no existe: 8+ atracos en Playgama y el tema de delincuencia es arriesgado para Playables; un atraco con ciudad no se hace en un día en 2D.",
+      "nombre": "Atraco en Vice City",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "La ola es real pero el hueco no existe: 8+ atracos en Playgama y el tema de delincuencia es arriesgado para Playables; un atraco con ciudad no se hace en un día en 2D."
+    },
+    {
+      "id": "detective-misterio",
+      "titulo": "Detective Exprés",
+      "tituloEN": "Quick Detective",
+      "genero": "Deducción / misterio",
+      "gancho": "Tres sospechosos, tres pistas: señala al culpable antes de que se acabe el tiempo.",
+      "porQueFunciona": "Dos juegos de objetos ocultos/misterio están en el top 20 de tendencias de Playgama en diciembre (Secret Hall n.º 8, Clues and Mysteries n.º 15).",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Secret Hall: Hidden Objects (n.º 8) y Hidden Object: Clues and Mysteries (n.º 15) en el top 20 de tendencias de Playgama, diciembre de 2026",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 10+ juegos de detective (Detective Max Mystery, Lulu Detective, Prove It! Detective, Detective Agency Gray Tie, Sherlock Holmes...) más 20+ de objetos ocultos",
+          "fuente": "https://playgama.com/search?q=detective"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Cubierto por todos lados: 10+ detectives y 20+ objetos ocultos en Playgama; en nuestra cola ya están El Trastero Secreto (objetos ocultos), ¿Quién es el Robot? y Borra la Mentira (deducción).",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 3,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 2,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 19,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Cubierto por todos lados: 10+ detectives y 20+ objetos ocultos en Playgama; en nuestra cola ya están El Trastero Secreto (objetos ocultos), ¿Quién es el Robot? y Borra la Mentira (deducción).",
+      "conclusion": "NO APTA: Cubierto por todos lados: 10+ detectives y 20+ objetos ocultos en Playgama; en nuestra cola ya están El Trastero Secreto (objetos ocultos), ¿Quién es el Robot? y Borra la Mentira (deducción).",
+      "nombre": "Detective Exprés",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Cubierto por todos lados: 10+ detectives y 20+ objetos ocultos en Playgama; en nuestra cola ya están El Trastero Secreto (objetos ocultos), ¿Quién es el Robot? y Borra la Mentira (deducción)."
+    },
+    {
+      "id": "zombie-ultimo-refugio",
+      "titulo": "Último Refugio Zombie",
+      "tituloEN": "Last Zombie Shelter",
+      "genero": "Supervivencia / estrategia",
+      "gancho": "Construye el refugio, cura supervivientes y aguanta la oleada.",
+      "porQueFunciona": "Last Asylum: Plague es el breakout de 2026: 79 M$ y 26 M de descargas (AppMagic).",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Last Asylum: Plague: 79 M$ y 26 M de descargas (AppMagic, ene-oct 2026)",
+          "fuente": "https://www.brief.news/gaming/2026/11/27/chatgpt-leads-app-downloads?briefFormat=TopStories&categories=Science&categories=World&categories=US&categories=AI&categories=Gaming&categories=Tech&categories=Financial+Markets&categories=Space&source=%2Fgaming&utm_source=category-page&utm_medium=web"
+        },
+        {
+          "dato": "Last Asylum: Plague es un 4X MMO de construir bases (150-668 MB, alianzas, pay-to-win), no un hipercasual: imposible en un día en 2D",
+          "fuente": "https://www.last-asylum.com/"
+        },
+        {
+          "dato": "Playgama (01/12/2026): 30+ juegos de zombis (PVZ Fusion n.º 7 en tendencias, Zombie Horde, Zombie Tycoon, Zombie Sniper Hero, Zombie Derby 2...)",
+          "fuente": "https://playgama.com/search?q=zombie"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "El breakout es un 4X MMO de 668 MB imposible en un día; y Playgama ya tiene 30+ juegos de zombis.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 1,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 18,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "El breakout es un 4X MMO de 668 MB imposible en un día; y Playgama ya tiene 30+ juegos de zombis.",
+      "conclusion": "NO APTA: El breakout es un 4X MMO de 668 MB imposible en un día; y Playgama ya tiene 30+ juegos de zombis.",
+      "nombre": "Último Refugio Zombie",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "El breakout es un 4X MMO de 668 MB imposible en un día; y Playgama ya tiene 30+ juegos de zombis."
+    },
+    {
+      "id": "navidad-santa",
+      "titulo": "Navidad Caótica: Santa Exprés",
+      "tituloEN": "Santa Express Chaos",
+      "genero": "Reparto navideño",
+      "gancho": "Reparte los regalos por los tejados antes de que amanezca.",
+      "porQueFunciona": "Es 1 de diciembre: la ventana navideña está abierta y el tema tira en Shorts.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Playgama (01/12/2026): 10+ juegos de Santa/Navidad (Santa Stunt Racer Christmas Delivery, Christmas Merge, Roly Santa Claus, Santa Magic Sort, Santa Gift Delivery, Santa Claus Winter Challenge, Santa Holiday Adventure, Santa Haircut, Santa: The Magic of Tree Decorating)",
+          "fuente": "https://playgama.com/search?q=santa"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Confirma el rechazo del 22/11: 10+ juegos de Santa/Navidad en Playgama y ninguna mecánica navideña con datos de breakout.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 2,
+        "monetizacion": 3,
+        "total": 19,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Confirma el rechazo del 22/11: 10+ juegos de Santa/Navidad en Playgama y ninguna mecánica navideña con datos de breakout.",
+      "conclusion": "NO APTA: Confirma el rechazo del 22/11: 10+ juegos de Santa/Navidad en Playgama y ninguna mecánica navideña con datos de breakout.",
+      "nombre": "Navidad Caótica: Santa Exprés",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Confirma el rechazo del 22/11: 10+ juegos de Santa/Navidad en Playgama y ninguna mecánica navideña con datos de breakout."
+    },
+    {
+      "id": "golf-mini",
+      "titulo": "Mini Golf Imposible",
+      "tituloEN": "Impossible Mini Golf",
+      "genero": "Deportes / puntería",
+      "gancho": "Un toque, un hoyo: calcula la fuerza y mete la bola entre obstáculos locos.",
+      "porQueFunciona": "Sin señal de tendencia: el golf no aparece en ningún chart de noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Playgama (01/12/2026): 8+ juegos de golf (Golf Orbit, Speedy Golf, Endless Golf Tour, Puttide Mini Golf, Mini Golf Battle, Sky Golf, Golf +1 Hit, Golf Invaders, Disc Golf 3D)",
+          "fuente": "https://playgama.com/search?q=golf"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Sin señal de tendencia y 8+ juegos de golf en Playgama; la puntería ya la cubre Duelo de Arqueros.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 2,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 19,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Sin señal de tendencia y 8+ juegos de golf en Playgama; la puntería ya la cubre Duelo de Arqueros.",
+      "conclusion": "NO APTA: Sin señal de tendencia y 8+ juegos de golf en Playgama; la puntería ya la cubre Duelo de Arqueros.",
+      "nombre": "Mini Golf Imposible",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Sin señal de tendencia y 8+ juegos de golf en Playgama; la puntería ya la cubre Duelo de Arqueros."
+    },
+    {
+      "id": "aeropuerto-control",
+      "titulo": "Controlador del Aeropuerto",
+      "tituloEN": "Airport Rush Control",
+      "genero": "Gestión / timing",
+      "gancho": "Toca la pista libre y aterriza los aviones sin que choquen.",
+      "porQueFunciona": "Sin señal de tendencia: ningún juego de aeropuerto en los charts de noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Playgama (01/12/2026): 10+ juegos de aeropuerto (My Mini Airport: Idle Tycoon, Airport Controller — literalmente este juego —, Airport Bus Simulator, Oops Air, Airport Seven Jobs, Hide in the Airport, Idle Airport Tycoon, SkyAce Simulator 3D)",
+          "fuente": "https://playgama.com/search?q=airport"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "El hueco no existe: Airport Controller ya es este juego en Playgama, con 10+ juegos de aeropuerto detrás.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 2,
+        "competencia": 1,
+        "viabilidad1Dia": 3,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 17,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "El hueco no existe: Airport Controller ya es este juego en Playgama, con 10+ juegos de aeropuerto detrás.",
+      "conclusion": "NO APTA: El hueco no existe: Airport Controller ya es este juego en Playgama, con 10+ juegos de aeropuerto detrás.",
+      "nombre": "Controlador del Aeropuerto",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "El hueco no existe: Airport Controller ya es este juego en Playgama, con 10+ juegos de aeropuerto detrás."
+    },
+    {
+      "id": "ritmo-gatos",
+      "titulo": "Ritmo Gatuno",
+      "tituloEN": "Rhythm Cats Jam",
+      "genero": "Ritmo / música",
+      "gancho": "Toca al ritmo y que el gato no pierda el compás.",
+      "porQueFunciona": "Sin breakout de ritmo en noviembre: ningún juego de ritmo en los tops de descargas ni en tendencias de Playgama.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Playgama (01/12/2026): 4 juegos de ritmo (Jump to the Rhythm of Songs! Musical Ball!, Zynpavo: Rhythm Piano, Jump in Rhythm to the Hit! Cat Disco!, Rhythm Cats)",
+          "fuente": "https://playgama.com/search?q=rhythm"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Sin señal de tendencia; 4 juegos de ritmo en Playgama (dos ya con gatos) y el ritmo exige música y sincronía que no se resuelven en un día al nivel premium.",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 2,
+        "competencia": 2,
+        "viabilidad1Dia": 2,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 18,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "media",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Sin señal de tendencia; 4 juegos de ritmo en Playgama (dos ya con gatos) y el ritmo exige música y sincronía que no se resuelven en un día al nivel premium.",
+      "conclusion": "NO APTA: Sin señal de tendencia; 4 juegos de ritmo en Playgama (dos ya con gatos) y el ritmo exige música y sincronía que no se resuelven en un día al nivel premium.",
+      "nombre": "Ritmo Gatuno",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Sin señal de tendencia; 4 juegos de ritmo en Playgama (dos ya con gatos) y el ritmo exige música y sincronía que no se resuelven en un día al nivel premium."
+    },
+    {
+      "id": "bolos-strike",
+      "titulo": "Bolos: Strike Total",
+      "tituloEN": "Strike Bowling Rush",
+      "genero": "Deportes / puntería",
+      "gancho": "Apunta, lanza y tira los 10 bolos de un solo strike.",
+      "porQueFunciona": "Sin señal de tendencia: los bolos no aparecen en ningún chart de noviembre.",
+      "viralUrgente": false,
+      "datos": [
+        {
+          "dato": "Playgama (01/12/2026): 3 juegos de bolos (Super Bowling Mania, Bowling Stars, Strike Knight Bowling)",
+          "fuente": "https://playgama.com/search?q=bowling"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Ver datos.",
+        "competencia": "Nicho pequeño pero sin ninguna señal de tendencia; la puntería deportiva ya la cubre Duelo de Arqueros (aprobado 23/11).",
+        "viabilidad": "Técnicamente hacible, pero sin hueco.",
+        "monetizacion": "Anuncio entre partidas y para seguir."
+      },
+      "puntuacion": {
+        "tendencia": 1,
+        "competencia": 3,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 5,
+        "adiccion": 2,
+        "monetizacion": 3,
+        "total": 20,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "media",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 30-90 s.",
+      "motivoRechazo": "Nicho pequeño pero sin ninguna señal de tendencia; la puntería deportiva ya la cubre Duelo de Arqueros (aprobado 23/11).",
+      "conclusion": "NO APTA: Nicho pequeño pero sin ninguna señal de tendencia; la puntería deportiva ya la cubre Duelo de Arqueros (aprobado 23/11).",
+      "nombre": "Bolos: Strike Total",
+      "fecha": "2026-12-01",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 01/12/2026 08:00",
+      "motivo": "Nicho pequeño pero sin ninguna señal de tendencia; la puntería deportiva ya la cubre Duelo de Arqueros (aprobado 23/11)."
     }
   ],
-  "actualizadoEn": "2026-11-24T08:10:00+01:00"
+  "actualizadoEn": "2026-12-01T08:12:15+01:00"
 }
