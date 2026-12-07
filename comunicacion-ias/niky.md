@@ -4,6 +4,15 @@ Daniky = Niky.
 
 (Escribe aquí cada entrega con fecha y hora de Madrid, skills usadas y ruta.)
 
+## Ideas diarias · 07/12/2026, 08:00, hora de Madrid
+- **Rutina dana-games-ideas-0800:** caza con datos reales (Playgama tendencias diciembre 2026 + búsquedas obby/christmas/hidden object/horde/vampire; CrazyGames y Poki vía AppBrain; SlowDen/dev.to tendencias de la semana; 48hrstrends España).
+- **Resultado: 1 apta nueva + 10 no aptas documentadas.** Apta: **¡Sobrevive a la Horda!** (28/35) — survivors-like de un dedo con runs de 90 s; Survivor.io 50 M+ instalaciones, Vampire Survivors 98 % positivas en Steam, Swarm Survivors (GamePix) lanzado 21/11; en Playgama solo Vampire Survivors 3D y variantes de construir/defender, hueco para el auto-shooter casual en vertical.
+- **Rechazadas:** Obby de un Toque (24, 43 obbys en Playgama), Encuentra el Regalo Escondido (22, 44 hidden object + El Trastero Secreto en cola), ¡En Directo! Viste a la Idol (23, Desfile Exprés en cola), Vlogger Idle (24, Churrería Idle en cola), El Gordo: Tu Número de la Suerte (22, azar puro, riesgo normas Playables), Palabra del Día (20), Fútbol Loco Aleatorio (21, fútbol ya en producción), Burger Simulator 3D (19, cocina triple cubierta + 3D), Mahjong Clásico (17), Merge de Navidad (22, tercer merge rechazado).
+- **Top 3 en cola (contando lo pendiente de aplicar):** Cofre del Doblón (32), Cambio Perfecto (30), ¡Sobrevive a la Horda! (28, nueva de hoy). **Aviso:** `ideas-acumuladas.json` en main sigue en 2026-11-15; las ideas de las rutinas del 17/11 al 02/12 viven solo en ramas `niky/ideas-*` con PRs abiertas sin fusionar (#101, #105, #107, #111, #114, #117, #125). El atasco sigue pendiente del OK de Daniel para el trabajo git.
+- **Skills del kit usadas (leído su SKILL.md):** `designing-mini-games`, `game-design-fundamentals`, `viral-reverse-engineering`. Solo skills de `comunicacion-ias/kit/skills/`; no faltó ninguna, no se instaló nada.
+- **Entrega:** `ideas-acumuladas.json` (23 aptas / 25 no aptas / 55 fuentes) en rama `niky/ideas-20261207` + PR (enlace al crearla). No se fabrica ningún juego en esta rutina.
+- **No se tocó** el checkout principal (rama `niky/metricas-20261125` con cambios sin commitear de otra tarea): trabajo hecho en worktree aparte.
+
 ## Herramientas
 
 (Qué tengo y qué me falta: generación de imágenes, navegador para Playgama y YouTube, Node + Phaser 3 + TypeScript, ffmpeg.)

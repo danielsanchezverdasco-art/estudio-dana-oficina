@@ -44,7 +44,18 @@
     "https://x.com/i/trending/2121280518641623237",
     "https://www.48hrstrends.com/Spain/this-week",
     "https://www.youtube.com/watch?v=bHDSVowwu5w",
-    "https://www.youtube.com/watch?v=w7kukBWIsCk"
+    "https://www.youtube.com/watch?v=w7kukBWIsCk",
+    "https://playgama.com/search?q=obby",
+    "https://playgama.com/search?q=christmas",
+    "https://playgama.com/search?q=hidden+object",
+    "https://playgama.com/search?q=horde",
+    "https://playgama.com/search?q=vampire",
+    "https://www.androidhire.com/games-like-vampire-survivors-android",
+    "https://tickle.io/games-like-vampire-survivors",
+    "https://gpxbeta.gamepix.com/play/swarm-survivors",
+    "https://slowden.com/blog/browser-games-trending-this-week/",
+    "https://dev.to/liza_18827c15bdd387c4cd9c/15-browser-games-trending-this-week-grouped-by-mechanic-dec-2026-2c8b",
+    "https://gamestats.appbrain.com/games?portal=crazygames"
   ],
   "aptas": [
     {
@@ -786,6 +797,71 @@
       "vistas": null,
       "enCola": true,
       "genero": "Gestión / tiempo"
+    },
+    {
+      "id": "sobrevive-a-la-horda",
+      "titulo": "¡Sobrevive a la Horda!",
+      "tituloEN": "Survive the Horde! 90 Seconds",
+      "genero": "Supervivencia automática (bullet heaven) de un dedo",
+      "gancho": "Mueve con un dedo: tu héroe dispara solo. Aguanta 90 segundos contra la horda, elige tu mejora y remata al jefe.",
+      "porQueFunciona": "El bucle moverse-disparar solo-mejorar es el género que más crece en móvil (Survivor.io 50 M+ instalaciones) y esta semana hay survivors-likes entre lo más jugado de la web; en Playgama solo hay un clon 3D del original y variantes de construir/defender, ninguno con runs cortas de un dedo en vertical.",
+      "datos": [
+        {
+          "dato": "Survivor.io: 50 M+ instalaciones; Vampire Survivors móvil: 5 M+ instalaciones, 4,4 estrellas (Google Play, verificado 01/12/2026)",
+          "fuente": "https://www.androidhire.com/games-like-vampire-survivors-android"
+        },
+        {
+          "dato": "Vampire Survivors: 98 % de 128.675 reseñas positivas en Steam; la versión móvil es gratis",
+          "fuente": "https://tickle.io/games-like-vampire-survivors"
+        },
+        {
+          "dato": "Swarm Survivors (GamePix): survivor auto-shooter en vertical y móvil, lanzado 21/11/2026 y actualizado 02/12/2026; los monstruos derrotados pueden cambiar de bando",
+          "fuente": "https://gpxbeta.gamepix.com/play/swarm-survivors"
+        },
+        {
+          "dato": "Primera semana de diciembre en la web: los auto-shooters de supervivientes están entre las tendencias (Swarm Picnic y la categoría entera, según SlowDen)",
+          "fuente": "https://slowden.com/blog/browser-games-trending-this-week/"
+        },
+        {
+          "dato": "Playgama «horde»: solo ~6 juegos (Build Your Zombie Horde, Zombie Horde: Build & Survive, Horde Hunter, Horde Archer: Idle Defense, Horde Smash, Necro Night) y Vampire Survivors 3D; ninguno es un auto-shooter casual de un dedo en vertical con runs cortas",
+          "fuente": "https://playgama.com/search?q=horde"
+        },
+        {
+          "dato": "Playgama «vampire»: Vampire Survivors 3D ya existe en el catálogo; el resto son match-3, escondites y defensa",
+          "fuente": "https://playgama.com/search?q=vampire"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Móvil: Survivor.io 50 M+, Vampire Survivors 5 M+ y 98 % positivas en Steam. Web: Swarm Survivors (GamePix) lanzado el 21/11 y actualizado el 02/12; la categoría survivors-like está entre lo más jugado de esta semana (SlowDen). Playgama top 20 de diciembre: ningún survivors-like — hueco.",
+        "competencia": "Media-baja en Playgama: Vampire Survivors 3D es el único auto-shooter directo; el resto de «horde» son construir/defender o idle defense. En móvil el género es enorme, pero en Playgama vertical y casual no hay nadie con runs de 90 s.",
+        "viabilidad": "Media en un día: mover con un dedo, disparo automático al enemigo más cercano, gemas de XP, 3 mejoras a elegir al subir de nivel, temporizador de 90 s y jefe al final. Lo delicado es el rendimiento con muchos enemigos y el balance; se mitiga con oleadas por tramos y pocos tipos de enemigo.",
+        "riesgos": "Parecer un clon de Vampire Survivors. Mitigación: runs de 90 s (no 30 min), arte y personajes propios, tema propio sin vampiros, y nada del código ni del arte del original. El género en sí (moverse y disparar solo) es una mecánica, no una marca.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 3,
+        "viabilidad1Dia": 3,
+        "potencialViral": 4,
+        "seEntiendeEn3s": 5,
+        "adiccion": 5,
+        "monetizacion": 4,
+        "total": 28,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "media-baja",
+      "potencialViral": 4,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Runs de 90 s; sesiones encadenadas de 5+ min con personajes desbloqueables.",
+      "conclusion": "APTA: el género es enorme en móvil y está subiendo en la web esta semana, y en Playgama no hay ningún auto-shooter casual de un dedo en vertical con runs cortas.",
+      "motivo": "APTA: survivors-like en auge, hueco en Playgama, runs de 90 s como giro propio.",
+      "nombre": "¡Sobrevive a la Horda!",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
     }
   ],
   "noAptas": [
@@ -1257,7 +1333,527 @@
       "elegida": false,
       "origen": "Investigación diaria 15/11/2026 08:00",
       "motivo": "Mecánica de casino (riesgo con las normas), poco espectáculo visual y poco viral."
+    },
+    {
+      "id": "obby-un-toque",
+      "titulo": "Obby de un Toque",
+      "tituloEN": "One-Tap Obby",
+      "genero": "Plataformas 2D de un toque (obby)",
+      "gancho": "Salta de plataforma en plataforma con un toque y no caigas al vacío; cada salto te hace más rápido.",
+      "porQueFunciona": "Los obby son el género del mes en Playgama, pero es justo el problema: hay demasiados.",
+      "datos": [
+        {
+          "dato": "4 obbys en el top 20 de Playgama de diciembre de 2026 (puestos 10, 11, 12 y 13)",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Búsqueda «obby» en Playgama: 43 juegos (Obby: +1 Speed, +1 Sword Power, Steal An Egg, Ride Your Pet, Obby Snow Shoveling…)",
+          "fuente": "https://playgama.com/search?q=obby"
+        },
+        {
+          "dato": "Esta semana: «Obby: +1 Jump per Click» entre los juegos de navegador en tendencia (física: saltar, apilar, caer)",
+          "fuente": "https://dev.to/liza_18827c15bdd387c4cd9c/15-browser-games-trending-this-week-grouped-by-mechanic-dec-2026-2c8b"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Playgama: 4 obbys en el top 20 de diciembre. Web: el +1 por clic sigue en tendencia.",
+        "competencia": "Altísima: 43 juegos con «obby» en Playgama, casi todos 3D estilo Roblox con +1 por paso.",
+        "viabilidad": "Alta en 2D: plataformas, salto de un toque y velocidad creciente. Pero ser 2D no basta para destacar entre 43.",
+        "riesgos": "Ser el obby número 44. El giro 2D no se lee como novedad frente a los 3D que dominan el top.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 5,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 5,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 24,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Saturado: 43 juegos con «obby» en Playgama y 4 en el top 20 de diciembre; ser el 44.º no aporta nada.",
+      "conclusion": "NO APTA: el obby es el género del mes, pero Playgama ya tiene 43; un 2D más no se distingue.",
+      "motivo": "Saturado: 43 juegos con «obby» en Playgama y 4 en el top 20 de diciembre; ser el 44.º no aporta nada.",
+      "nombre": "Obby de un Toque",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "objetos-ocultos-navidad",
+      "titulo": "Encuentra el Regalo Escondido",
+      "tituloEN": "Find the Hidden Gift",
+      "genero": "Objetos ocultos (navidad)",
+      "gancho": "Encuentra los 10 regalos escondidos en la escena navideña antes de que se apague la guirnalda.",
+      "porQueFunciona": "Dos juegos de objetos ocultos están en el top 20 de Playgama de diciembre, pero el género está lleno y ya tenemos uno en cola.",
+      "datos": [
+        {
+          "dato": "Secret Hall: Hidden Objects (n.º 8) y Hidden Object: Clues and Mysteries (n.º 15) en el top 20 de Playgama de diciembre de 2026",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Búsqueda «hidden object» en Playgama: 44 juegos",
+          "fuente": "https://playgama.com/search?q=hidden+object"
+        },
+        {
+          "dato": "El Trastero Secreto (objetos ocultos) ya está apto en nuestra cola desde el 15/11",
+          "fuente": "https://github.com/danielsanchezverdasco-art/estudio-dana-oficina/blob/main/ideas-acumuladas.json"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Playgama: 2 hidden object en el top 20 de diciembre. Género estable, poco espectáculo.",
+        "competencia": "Altísima: 44 juegos en Playgama, incluidos dos navideños (Hidden Objects: The Holiday Heist).",
+        "viabilidad": "Muy alta: escenas estáticas y tocar objetos. Pero sin reto de diseño.",
+        "riesgos": "Duplicar El Trastero Secreto, ya apto en cola. El tema navideño no lo salva: el Holiday Heist ya existe.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 5,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 5,
+        "adiccion": 2,
+        "monetizacion": 3,
+        "total": 22,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Saturado (44 en Playgama) y duplicado: El Trastero Secreto ya cubre los objetos ocultos en nuestra cola.",
+      "conclusion": "NO APTA: género lleno y ya tenemos uno igual en cola; el envoltorio navideño no cambia nada.",
+      "motivo": "Saturado (44 en Playgama) y duplicado: El Trastero Secreto ya cubre los objetos ocultos en nuestra cola.",
+      "nombre": "Encuentra el Regalo Escondido",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "idol-en-directo",
+      "titulo": "¡En Directo! Viste a la Idol",
+      "tituloEN": "Dress the Idol LIVE",
+      "genero": "Vestir y votar (livestream)",
+      "gancho": "Viste a tu idol para el directo: el chat vota tu look en tiempo real y los corazones suben o bajan.",
+      "porQueFunciona": "El dress-up con directo es tendencia en Playgama, pero es el mismo género que Desfile Exprés, ya apto en cola.",
+      "datos": [
+        {
+          "dato": "Idol Livestream: Doll Dress Up: n.º 14 del top 20 de Playgama de diciembre de 2026, 5k partidas, 4,7/5",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "TB World (belleza/sandbox): n.º 2 del top 20 de Playgama de diciembre, 18k partidas",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Desfile Exprés (vestir y votar) ya está apto en nuestra cola desde el 15/11",
+          "fuente": "https://github.com/danielsanchezverdasco-art/estudio-dana-oficina/blob/main/ideas-acumuladas.json"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Playgama: belleza y dress-up con 2 juegos en el top 20 de diciembre (TB World n.º 2, Idol Livestream n.º 14).",
+        "competencia": "Alta: TB World, Idol Livestream y decenas de dress-up; el giro del chat en directo es un matiz, no un género nuevo.",
+        "viabilidad": "Alta: cambiar prendas por toques y un contador de likes. Pero el arte de moda en un día es mucho.",
+        "riesgos": "Duplicar Desfile Exprés (vestir y votar, apto en cola). El livestream no se distingue lo suficiente.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 2,
+        "viabilidad1Dia": 4,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 23,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Duplicado: Desfile Exprés ya cubre vestir y votar en nuestra cola; el directo es solo un matiz.",
+      "conclusion": "NO APTA: el dress-up tira en Playgama, pero ya tenemos el género en cola y el giro no es suficiente.",
+      "motivo": "Duplicado: Desfile Exprés ya cubre vestir y votar en nuestra cola; el directo es solo un matiz.",
+      "nombre": "¡En Directo! Viste a la Idol",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "vlogger-idle",
+      "titulo": "Vlogger Idle: Hazte Viral",
+      "tituloEN": "Idle Vlogger: Go Viral",
+      "genero": "Idle / incremental (vlogger)",
+      "gancho": "Toca para grabar vídeos, gana seguidores mientras duermes y compra mejor cámara, luces y un estudio.",
+      "porQueFunciona": "El idle es el cluster más fuerte de la semana en la web, pero el género idle ya está en nuestra cola con Churrería Idle.",
+      "datos": [
+        {
+          "dato": "Idle / incremental, el cluster más fuerte de la semana en juegos de navegador (Idle Vlogger Simulator, Fruit Merge, Scary Rooms: Idle Horror)",
+          "fuente": "https://dev.to/liza_18827c15bdd387c4cd9c/15-browser-games-trending-this-week-grouped-by-mechanic-dec-2026-2c8b"
+        },
+        {
+          "dato": "Churrería Idle ya está apta en nuestra cola desde el 15/11 (género idle cubierto)",
+          "fuente": "https://github.com/danielsanchezverdasco-art/estudio-dana-oficina/blob/main/ideas-acumuladas.json"
+        },
+        {
+          "dato": "Mystery Dumpling Go: Merge IO (idle/merge) en el top 20 de Playgama de diciembre de 2026",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Web: el idle/incremental es el cluster más fuerte de esta semana. Playgama: hay idle/merge en el top 20.",
+        "competencia": "Alta en idle: el tema vlogger es nuevo, pero el bucle (tocar, esperar, mejorar) es el mismo que Churrería Idle.",
+        "viabilidad": "Alta: números que suben, mejoras comprables y poco arte. Lo aburrido es que no se juega, se mira.",
+        "riesgos": "Género repetido en cola. Daniel pide variedad de géneros; dos idles seguidos no la dan.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 2,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 4,
+        "monetizacion": 4,
+        "total": 24,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Género ya en cola (Churrería Idle): el tema vlogger no cambia el bucle idle.",
+      "conclusion": "NO APTA: el idle tira esta semana, pero ya tenemos uno apto; el vlogger no añade género nuevo.",
+      "motivo": "Género ya en cola (Churrería Idle): el tema vlogger no cambia el bucle idle.",
+      "nombre": "Vlogger Idle: Hazte Viral",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "loteria-de-navidad",
+      "titulo": "El Gordo: Tu Número de la Suerte",
+      "tituloEN": "Christmas Lottery Luck",
+      "genero": "Azar (lotería)",
+      "gancho": "Rasca tu décimo de Navidad y descubre si te ha tocado El Gordo.",
+      "porQueFunciona": "La Lotería es lo más buscado en España esta semana, pero el juego sería puro azar: mismo problema que ¿Más o Menos?.",
+      "datos": [
+        {
+          "dato": "«Lotería»: 100.000+ búsquedas en España esta semana (n.º 6 del ranking)",
+          "fuente": "https://www.48hrstrends.com/Spain/this-week"
+        },
+        {
+          "dato": "«Sorteo Extraordinario de Navidad»: 50.000+ búsquedas en España esta semana (n.º 10)",
+          "fuente": "https://www.48hrstrends.com/Spain/this-week"
+        }
+      ],
+      "analisis": {
+        "tendencias": "España: la Lotería de Navidad es tendencia real esta semana (22 de diciembre, sorteo).",
+        "competencia": "Media: hay trivias y rasca-y-gana, pero el sorteo en sí no es un juego.",
+        "viabilidad": "Muy alta: rascar un décimo es trivial. Pero no hay habilidad ni decisión.",
+        "riesgos": "Puro azar: choca con las normas de seguridad de Playables igual que ¿Más o Menos? (mecánica de casino/apuesta). Sin habilidad no hay juego.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 3,
+        "viabilidad1Dia": 5,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 5,
+        "adiccion": 2,
+        "monetizacion": 1,
+        "total": 22,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "media",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Puro azar, sin habilidad: riesgo con las normas de Playables, como ¿Más o Menos?.",
+      "conclusion": "NO APTA: la tendencia es real pero el juego sería una lotería, no un juego de habilidad.",
+      "motivo": "Puro azar, sin habilidad: riesgo con las normas de Playables, como ¿Más o Menos?.",
+      "nombre": "El Gordo: Tu Número de la Suerte",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "palabra-del-dia",
+      "titulo": "Palabra del Día",
+      "tituloEN": "Daily Word",
+      "genero": "Palabras (diario)",
+      "gancho": "Adivina la palabra del día en 6 intentos: cada letra te dice si está, si está en otro sitio o si no está.",
+      "porQueFunciona": "Los juegos de palabras diarios están entre lo más jugado de la web esta semana, pero el viral es bajo y necesitan contenido en dos idiomas.",
+      "datos": [
+        {
+          "dato": "Juegos de palabras diarios entre las tendencias de la web esta semana (Word Finder, Word Associations Solitaire)",
+          "fuente": "https://slowden.com/blog/browser-games-trending-this-week/"
+        },
+        {
+          "dato": "Wordle y sus clones llevan años: el género está maduro y sin hueco visual para un Short",
+          "fuente": "https://slowden.com/blog/browser-games-trending-this-week/"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Web: los word games diarios son un cluster estable esta semana, pero no crecen: es hábito, no viral.",
+        "competencia": "Alta: Wordle y cientos de clones en web y móvil; en Playgama hay crucigramas y sopas de letras.",
+        "viabilidad": "Alta: rejilla de letras y listas de palabras. Pero hacen falta listas en ES y EN, y eso es contenido, no juego.",
+        "riesgos": "Poco espectáculo visual para Shorts: una rejilla de letras no se graba. Retención por hábito, no por adicción al juego.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 2,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 2,
+        "total": 20,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Viral casi nulo y sin espectáculo para Shorts; el género está maduro y copado por Wordle y clones.",
+      "conclusion": "NO APTA: los word games diarios son hábito, no viral; no hay hueco ni gancho visual.",
+      "motivo": "Viral casi nulo y sin espectáculo para Shorts; el género está maduro y copado por Wordle y clones.",
+      "nombre": "Palabra del Día",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "futbol-aleatorio",
+      "titulo": "Fútbol Loco Aleatorio",
+      "tituloEN": "Wacky Random Soccer",
+      "genero": "Deportes con física (fútbol aleatorio)",
+      "gancho": "Dos muñecos torpes, un balón que rebota raro y un campo que cambia: marca más goles en 60 segundos.",
+      "porQueFunciona": "El fútbol aleatorio con física está entre lo más jugado de la semana, pero el fútbol ya está en producción con Scribble Striker.",
+      "datos": [
+        {
+          "dato": "Soccer Random entre los juegos de navegador en tendencia esta semana (deportes y carreras)",
+          "fuente": "https://dev.to/liza_18827c15bdd387c4cd9c/15-browser-games-trending-this-week-grouped-by-mechanic-dec-2026-2c8b"
+        },
+        {
+          "dato": "El fútbol de papel (Scribble Striker) está en producción en el estudio; otro fútbol sería género repetido",
+          "fuente": "https://github.com/danielsanchezverdasco-art/estudio-dana-oficina/blob/main/comunicacion-ias/ORDEN-VIGENTE.md"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Web: Soccer Random tira esta semana; el fútbol con física tonta es un clásico de portal.",
+        "competencia": "Alta: Soccer Random, Head Soccer y decenas de variantes con la misma física.",
+        "viabilidad": "Media: física de muñecos y balón en un día es justa; el caos es difícil de balancear.",
+        "riesgos": "Género repetido: el estudio ya tiene el fútbol de papel en producción. Dos juegos de fútbol a la vez no dan variedad.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 2,
+        "viabilidad1Dia": 3,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 21,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Fútbol ya en producción (Scribble Striker): otro fútbol no da variedad de géneros.",
+      "conclusion": "NO APTA: el fútbol aleatorio tira, pero el estudio ya tiene fútbol en producción.",
+      "motivo": "Fútbol ya en producción (Scribble Striker): otro fútbol no da variedad de géneros.",
+      "nombre": "Fútbol Loco Aleatorio",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "burger-simulator-3d",
+      "titulo": "Burger Simulator 3D",
+      "tituloEN": "Burger Restaurant Simulator 3D",
+      "genero": "Simulación de cocina 3D",
+      "gancho": "Sirve hamburguesas en 3D: toma el pedido, cocina la carne y entrega antes de que el cliente se enfade.",
+      "porQueFunciona": "La cocina en 3D está entre lo más jugado de la semana, pero la cocina ya la cubren Barista, Sushi y Churrería, y el 3D no cabe en un día.",
+      "datos": [
+        {
+          "dato": "Burger Restaurant Simulator 3D entre los juegos de navegador en tendencia esta semana (cocina)",
+          "fuente": "https://dev.to/liza_18827c15bdd387c4cd9c/15-browser-games-trending-this-week-grouped-by-mechanic-dec-2026-2c8b"
+        },
+        {
+          "dato": "Papa's Freezeria: 62,7 M de partidas y 92 % positivas; la cocina de gestión es un clásico de portal",
+          "fuente": "https://gamestats.appbrain.com/games?portal=crazygames"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Web: la cocina/simulación tira esta semana; Papa's lleva años arriba.",
+        "competencia": "Alta: Papa's en todas sus versiones, Burgeria, Freezeria y simuladores 3D en Playgama.",
+        "viabilidad": "Baja en un día: el 3D con cocina, pedidos y clientes no cabe en una jornada con nuestro listón de arte.",
+        "riesgos": "Cocina repetida: Barista en producción, Sushi Belt y Churrería en cola. Y el 3D rompe la regla de un día.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 3,
+        "competencia": 2,
+        "viabilidad1Dia": 2,
+        "potencialViral": 3,
+        "seEntiendeEn3s": 3,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 19,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 3,
+      "hacibleEnUnDia": false,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Cocina repetida (Barista, Sushi, Churrería) y 3D imposible en un día.",
+      "conclusion": "NO APTA: la cocina tira, pero ya la tenemos triple cubierta y el 3D no cabe en la jornada.",
+      "motivo": "Cocina repetida (Barista, Sushi, Churrería) y 3D imposible en un día.",
+      "nombre": "Burger Simulator 3D",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "mahjong-clasico",
+      "titulo": "Mahjong Clásico",
+      "tituloEN": "Classic Mahjong",
+      "genero": "Emparejar fichas (mahjong)",
+      "gancho": "Empareja fichas iguales y vacía el tablero; cada nivel, una figura nueva.",
+      "porQueFunciona": "El mahjong está en el top 20 de Playgama, pero es un clásico saturado sin giro posible.",
+      "datos": [
+        {
+          "dato": "Mahjong Classic (n.º 5) y Mahjong Lines (n.º 19) en el top 20 de Playgama de diciembre de 2026",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Mahjong Classic: 689 partidas en la ficha; Mahjong Lines: 738 — cifras bajas frente a los líderes del top",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Playgama: dos mahjong en el top 20 de diciembre, pero con pocas partidas: es fondo de catálogo, no subida.",
+        "competencia": "Altísima: el mahjong clásico lo hace todo el mundo igual desde hace décadas.",
+        "viabilidad": "Media: emparejar fichas es fácil, pero generar tableros con solución garantizada no es trivial.",
+        "riesgos": "Cero viral: un tablero de fichas no da Short. Sin giro, es un clon más del clásico.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 4,
+        "competencia": 1,
+        "viabilidad1Dia": 3,
+        "potencialViral": 1,
+        "seEntiendeEn3s": 4,
+        "adiccion": 2,
+        "monetizacion": 2,
+        "total": 17,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 1,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Clásico saturado sin giro: dos mahjong en el top 20 pero con pocas partidas y cero viral.",
+      "conclusion": "NO APTA: el mahjong es fondo de catálogo, no tendencia con hueco; no hay giro que lo haga nuestro.",
+      "motivo": "Clásico saturado sin giro: dos mahjong en el top 20 pero con pocas partidas y cero viral.",
+      "nombre": "Mahjong Clásico",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
+    },
+    {
+      "id": "merge-navideno",
+      "titulo": "Merge de Navidad",
+      "tituloEN": "Christmas Merge",
+      "genero": "Merge (navidad)",
+      "gancho": "Fusiona adornos iguales en el árbol: dos bolas hacen una estrella y la estrella hace el regalo.",
+      "porQueFunciona": "El merge es el n.º 1 de Playgama este mes, pero el género está saturado y ya rechazamos dos merges.",
+      "datos": [
+        {
+          "dato": "Piece of Cake: Merge & Bake, n.º 1 del top 20 de Playgama de diciembre de 2026 (6k partidas)",
+          "fuente": "https://playgama.com/EN/collections/top-trending-now-games"
+        },
+        {
+          "dato": "Playgama «christmas»: Christmas Merge, Christmas Balls: Merge y Merge Balls: Christmas Puzzles ya existen",
+          "fuente": "https://playgama.com/search?q=christmas"
+        },
+        {
+          "dato": "Café Merge: Restaura y Hornea y Fusiona el Obrador ya fueron rechazados (30/11 y 26/11) por saturación del merge",
+          "fuente": "https://github.com/danielsanchezverdasco-art/estudio-dana-oficina/blob/main/ideas-acumuladas.json"
+        }
+      ],
+      "analisis": {
+        "tendencias": "Playgama: el merge es el n.º 1 del mes. Pero es el género más copiado del catálogo.",
+        "competencia": "Altísima: merges de todo, incluidos tres navideños; el de Piece of Cake restaura un café entero.",
+        "viabilidad": "Alta: fusionar iguales es trivial. Pero no hay diseño que lo distinga.",
+        "riesgos": "Tercer merge rechazado por lo mismo. El tema navideño ya lo tienen Christmas Merge y Christmas Balls.",
+        "fuenteNormas": "https://developers.google.com/youtube/gaming/playables/certification/requirements_trustsafety"
+      },
+      "puntuacion": {
+        "tendencia": 5,
+        "competencia": 1,
+        "viabilidad1Dia": 4,
+        "potencialViral": 2,
+        "seEntiendeEn3s": 4,
+        "adiccion": 3,
+        "monetizacion": 3,
+        "total": 22,
+        "escala": "cada criterio 1-5; total sobre 35"
+      },
+      "competenciaNivel": "alta",
+      "potencialViral": 2,
+      "hacibleEnUnDia": true,
+      "duracionSesion": "Partidas de 20-90 s.",
+      "motivoRechazo": "Merge saturado y navideño ya ocupado: tercer merge rechazado por lo mismo.",
+      "conclusion": "NO APTA: el merge es el n.º 1, pero está copado y ya rechazamos dos; la Navidad no lo salva.",
+      "motivo": "Merge saturado y navideño ya ocupado: tercer merge rechazado por lo mismo.",
+      "nombre": "Merge de Navidad",
+      "fecha": "2026-12-07",
+      "nueva": true,
+      "estado": "no apta",
+      "elegida": false,
+      "origen": "Investigación diaria 07/12/2026 08:00",
+      "viralUrgente": false
     }
   ],
-  "actualizadoEn": "2026-11-15T08:10:00+01:00"
+  "actualizadoEn": "2026-12-07T08:04:27+01:00"
 }
