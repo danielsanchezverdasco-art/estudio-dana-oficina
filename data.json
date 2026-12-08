@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:00:00+01:00",
+  "updatedAt": "2026-12-08T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 157,
+    "partidas": 159,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 79,
+      "partidas": 80,
       "vistas": null
     },
     {
@@ -1093,13 +1093,13 @@
   "actividad": [
     {
       "equipo": "Metro Nightmare",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 07/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Draft, 0 of 30 dias, 8 lanzamientos y 0 partidas.",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Draft, 0 of 30 dias, 8 lanzamientos y 0 partidas.",
       "estado": "en curso",
       "desde": null
     },
     {
       "equipo": "Mudanza Extrema",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 07/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Live, 1 of 30 dias, 5 lanzamientos, 2 partidas, 5:11 de media y 1,00 anuncios por partida (2 de 3 objetivos cumplidos).",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Live, 1 of 30 dias, 5 lanzamientos, 2 partidas, 5:11 de media y 1,00 anuncios por partida (2 de 3 objetivos cumplidos).",
       "estado": "esperando",
       "desde": null
     },
@@ -1129,25 +1129,25 @@
     },
     {
       "equipo": "Fútbol de papel",
-      "tarea": "En Sandbox de Playgama (Live in Sandbox, 19 dias restantes segun el panel). 07/12: Paper Soccer: 240 lanzamientos, 79 partidas, 79/100 partidas cualificadas; 2:54 de media en Sandbox (2m 54s en tiempo real; objetivo 5:00); 0,22 anuncios por partida (objetivo 0,30; no cumplido). Ingresos (Daily Earned) 0,05 $. Panel ESTABLE el 07/12 (leido dos veces, valores identicos). Campanas: Past campaigns 2 - Shared posts 1 (22-25 nov, Free, 19 gameplays, Done) y Starter boost (17-18 nov, Free, 5, Done); queda 1 of 2 left para compartir. Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
+      "tarea": "En Sandbox de Playgama (Live in Sandbox, 18 dias restantes segun el panel). 08/12: Paper Soccer: 241 lanzamientos, 80 partidas, 80/100 partidas cualificadas; 2:55 de media en Sandbox (2m 56s en tiempo real; objetivo 5:00); 0,22 anuncios por partida (objetivo 0,30; no cumplido). Ingresos (Daily Earned) 0,05 $. Panel ESTABLE el 08/12 (leido dos veces, valores identicos). Campanas: Past campaigns 2 - Shared posts 1 (22-25 nov, Free, 19 gameplays, Done) y Starter boost (17-18 nov, Free, 5, Done); queda 1 of 2 left para compartir. Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
       "estado": "en curso",
       "desde": null
     },
     {
       "equipo": "Relojes de lujo",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 07/12; su URL ya muestra \"This game doesn't exist\". Eliminado por orden de Daniel el 17/11. Ultimo dato 17/11: 9 lanzamientos, 3 partidas, 2/100 cualificadas, 0:58 de media y 2,00 anuncios por partida. Sin accion pendiente.",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12; su URL ya muestra \"This game doesn't exist\". Eliminado por orden de Daniel el 17/11. Ultimo dato 17/11: 9 lanzamientos, 3 partidas, 2/100 cualificadas, 0:58 de media y 2,00 anuncios por partida. Sin accion pendiente.",
       "estado": "esperando",
       "desde": null
     },
     {
       "equipo": "Paper Soccer Tycoon 8x10",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 07/12; su URL ya muestra \"This game doesn't exist\". Ultimo dato 24/11: 27 dias restantes, 3/100 cualificadas, 24:47 de media, 8 lanzamientos y 3 partidas (2 de 3 objetivos).",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12; su URL ya muestra \"This game doesn't exist\". Ultimo dato 24/11: 27 dias restantes, 3/100 cualificadas, 24:47 de media, 8 lanzamientos y 3 partidas (2 de 3 objetivos).",
       "estado": "esperando",
       "desde": null
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "07/12: Heli Rescue Heroes (Sandbox, 19 dias, 2/100 cualificadas, 1:56 de media, 3 lanzamientos, 2 partidas, pendientes 3) y Lifeboat Rescue (Sandbox, 18 dias, 1/100, 0:59, 4 lanzamientos, 1 partida, 1,00 anuncios/partida, pendientes 2). RECUPERACION - Giant Crane (Sandbox, 18 dias): vuelve a 3/100 cualificadas, 1:21 de media y 1,00 anuncios por partida, con las mismas 3 partidas y 7 lanzamientos; la anomalia del 02/12 (0/100, 0:00, 0,00) queda cerrada. Totales del panel 07/12: 484 lanzamientos, 157 partidas, 154 cualificadas (el 02/12 eran 471/151/148) y 0,57 $ de Daily Earned. Ningun juego nuevo en el panel el 07/12 (ni Gloom Crown Arena, ni Reboques & Caos, ni Tritura, ni Tasador, ni Arqueros, ni Monster Tavern, ni Sushi, ni Spot the Robot). La lista 'My Games' muestra en la pag. 2 a Slice & Serve y Marble Rush; en sus fichas el boton del starter boost dice 'Claim' (en el resto, 'Get for free'); no se pulso. NOVEDAD YouTube: la pagina publica @danagamesoficial ya no muestra 'Garden cars': ahora resuelve en 'Premium Trap' (@PremiumTrapTV), 2,73 mil suscriptores, 20 videos, 19 Shorts visibles; esos Shorts NO se cuentan como de Dana Games. IDs de panel: Heli cmwvinpg40y4sli0hgmlku7ov, Lifeboat cmwuwlow40o1eii0he0u33m87, Giant cmwuj0oxc048dnr0h8wvza6vt.",
+      "tarea": "08/12: Heli Rescue Heroes (Sandbox, 18 dias, 2/100 cualificadas, 1:56 de media, 3 lanzamientos, 2 partidas, pendientes 3; el boton del starter boost dice 'Claim', no se pulso) y Lifeboat Rescue (Sandbox, 17 dias, 1/100, 0:59, 4 lanzamientos, 1 partida, 1,00 anuncios/partida, pendientes 2). Scribble Striker - Menus nuevos (Sandbox, 10 dias): cualificadas 14/100 -> 17/100 con las mismas 17 partidas y anuncios 0,28 -> 0,35 (objetivo de anuncios CUMPLIDO; 10 juegos en total). Doubloon Rush (Sandbox, 11 dias): 6/100 cualificadas, 6 partidas, media 7:37 -> 6:30. Totales del panel 08/12: 486 lanzamientos, 159 partidas, 159 cualificadas (el 07/12 eran 484/157/154) y 0,57 $ de Daily Earned; por primera vez las cualificadas igualan a las partidas. Ningun juego nuevo en el panel el 08/12 (ni Gloom Crown Arena, ni Reboques & Caos, ni Tritura, ni Tasador, ni Arqueros, ni Monster Tavern, ni Sushi, ni Spot the Robot). NOVEDAD YouTube: la pagina publica @danagamesoficial sigue siendo 'Premium Trap' (@PremiumTrapTV), 2,73 mil suscriptores, 22 videos (el 07/12 eran 20) y 21 Shorts visibles (el 07/12 eran 19); esos Shorts NO se cuentan como de Dana Games. IDs de panel: Heli cmwvinpg40y4sli0hgmlku7ov, Lifeboat cmwuwlow40o1eii0he0u33m87, Giant cmwuj0oxc048dnr0h8wvza6vt.",
       "estado": "en curso",
       "desde": null
     },
