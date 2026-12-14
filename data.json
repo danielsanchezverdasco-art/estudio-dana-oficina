@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T11:00:00+01:00",
+  "updatedAt": "2026-12-14T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 159,
+    "partidas": 164,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 80,
+      "partidas": 85,
       "vistas": null
     },
     {
@@ -55,7 +55,7 @@
       "titulo": "Vecinos: El Reality v2",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 2,
       "vistas": null
     },
@@ -91,7 +91,7 @@
       "titulo": "Scribble Striker v2",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 0,
       "vistas": null
     },
@@ -128,7 +128,7 @@
       "estado": "desarrollo",
       "portada": null,
       "facturacion": 0.03,
-      "partidas": 14,
+      "partidas": 17,
       "vistas": null
     },
     {
@@ -145,7 +145,7 @@
       "titulo": "Dungeon Delve",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 4,
       "vistas": null
     },
@@ -199,7 +199,7 @@
       "titulo": "Crowd Clash",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 1,
       "vistas": null
     },
@@ -217,7 +217,7 @@
       "titulo": "Sculpt & Reveal (Esculpe la Figura)",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 3,
       "vistas": null
     },
@@ -226,8 +226,8 @@
       "titulo": "Doubloon Rush (Cofre del Doblon)",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
-      "partidas": 5,
+      "facturacion": 0.0,
+      "partidas": 6,
       "vistas": null
     },
     {
@@ -235,7 +235,7 @@
       "titulo": "Slice & Serve",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 0,
       "vistas": null
     },
@@ -244,7 +244,7 @@
       "titulo": "Marble Rush",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 0,
       "vistas": null
     },
@@ -253,7 +253,7 @@
       "titulo": "Lifeboat Rescue",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 1,
       "vistas": null
     },
@@ -262,7 +262,7 @@
       "titulo": "Heli Rescue Heroes",
       "estado": "desarrollo",
       "portada": null,
-      "facturacion": 0,
+      "facturacion": 0.0,
       "partidas": 2,
       "vistas": null
     },
@@ -1093,13 +1093,13 @@
   "actividad": [
     {
       "equipo": "Metro Nightmare",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Draft, 0 of 30 dias, 8 lanzamientos y 0 partidas.",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 14/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Draft, 0 of 30 dias, 8 lanzamientos y 0 partidas.",
       "estado": "en curso",
       "desde": null
     },
     {
       "equipo": "Mudanza Extrema",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Live, 1 of 30 dias, 5 lanzamientos, 2 partidas, 5:11 de media y 1,00 anuncios por partida (2 de 3 objetivos cumplidos).",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 14/12 (la lista muestra 27 juegos en total); su URL ya muestra \"This game doesn't exist\". Ultimo dato 16/11: Sandbox Live, 1 of 30 dias, 5 lanzamientos, 2 partidas, 5:11 de media y 1,00 anuncios por partida (2 de 3 objetivos cumplidos).",
       "estado": "esperando",
       "desde": null
     },
@@ -1129,25 +1129,25 @@
     },
     {
       "equipo": "Fútbol de papel",
-      "tarea": "En Sandbox de Playgama (Live in Sandbox, 18 dias restantes segun el panel). 08/12: Paper Soccer: 241 lanzamientos, 80 partidas, 80/100 partidas cualificadas; 2:55 de media en Sandbox (2m 56s en tiempo real; objetivo 5:00); 0,22 anuncios por partida (objetivo 0,30; no cumplido). Ingresos (Daily Earned) 0,05 $. Panel ESTABLE el 08/12 (leido dos veces, valores identicos). Campanas: Past campaigns 2 - Shared posts 1 (22-25 nov, Free, 19 gameplays, Done) y Starter boost (17-18 nov, Free, 5, Done); queda 1 of 2 left para compartir. Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
+      "tarea": "En Qualification de Playgama, 30 dias restantes el 14/12 (renovado: 'Updated 1h ago'). 251 lanzamientos, 85 partidas, 84/100 cualificadas; media 2:51 (real 3m 11s; objetivo 5:00); 0,21 anuncios/partida (objetivo 0,30). Daily Earned 0,05 $. Campanas Past 2 (Shared posts 19 gameplays y Starter boost 5, Done). Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
       "estado": "en curso",
       "desde": null
     },
     {
       "equipo": "Relojes de lujo",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12; su URL ya muestra \"This game doesn't exist\". Eliminado por orden de Daniel el 17/11. Ultimo dato 17/11: 9 lanzamientos, 3 partidas, 2/100 cualificadas, 0:58 de media y 2,00 anuncios por partida. Sin accion pendiente.",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 14/12; su URL ya muestra \"This game doesn't exist\". Eliminado por orden de Daniel el 17/11. Ultimo dato 17/11: 9 lanzamientos, 3 partidas, 2/100 cualificadas, 0:58 de media y 2,00 anuncios por partida. Sin accion pendiente.",
       "estado": "esperando",
       "desde": null
     },
     {
       "equipo": "Paper Soccer Tycoon 8x10",
-      "tarea": "Ya no aparece en el panel developer de Playgama el 08/12; su URL ya muestra \"This game doesn't exist\". Ultimo dato 24/11: 27 dias restantes, 3/100 cualificadas, 24:47 de media, 8 lanzamientos y 3 partidas (2 de 3 objetivos).",
+      "tarea": "Ya no aparece en el panel developer de Playgama el 14/12; su URL ya muestra \"This game doesn't exist\". Ultimo dato 24/11: 27 dias restantes, 3/100 cualificadas, 24:47 de media, 8 lanzamientos y 3 partidas (2 de 3 objetivos).",
       "estado": "esperando",
       "desde": null
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "08/12: Heli Rescue Heroes (Sandbox, 18 dias, 2/100 cualificadas, 1:56 de media, 3 lanzamientos, 2 partidas, pendientes 3; el boton del starter boost dice 'Claim', no se pulso) y Lifeboat Rescue (Sandbox, 17 dias, 1/100, 0:59, 4 lanzamientos, 1 partida, 1,00 anuncios/partida, pendientes 2). Scribble Striker - Menus nuevos (Sandbox, 10 dias): cualificadas 14/100 -> 17/100 con las mismas 17 partidas y anuncios 0,28 -> 0,35 (objetivo de anuncios CUMPLIDO; 10 juegos en total). Doubloon Rush (Sandbox, 11 dias): 6/100 cualificadas, 6 partidas, media 7:37 -> 6:30. Totales del panel 08/12: 486 lanzamientos, 159 partidas, 159 cualificadas (el 07/12 eran 484/157/154) y 0,57 $ de Daily Earned; por primera vez las cualificadas igualan a las partidas. Ningun juego nuevo en el panel el 08/12 (ni Gloom Crown Arena, ni Reboques & Caos, ni Tritura, ni Tasador, ni Arqueros, ni Monster Tavern, ni Sushi, ni Spot the Robot). NOVEDAD YouTube: la pagina publica @danagamesoficial sigue siendo 'Premium Trap' (@PremiumTrapTV), 2,73 mil suscriptores, 22 videos (el 07/12 eran 20) y 21 Shorts visibles (el 07/12 eran 19); esos Shorts NO se cuentan como de Dana Games. IDs de panel: Heli cmwvinpg40y4sli0hgmlku7ov, Lifeboat cmwuwlow40o1eii0he0u33m87, Giant cmwuj0oxc048dnr0h8wvza6vt.",
+      "tarea": "14/12: 27 juegos (25 Qualification, 2 Draft, 0 catalogo), sin juegos nuevos. Totales 517 lanzamientos, 164 partidas, 163 cualificadas, 0,57 $ (08/12: 486/159/159/0,57 $); +5 partidas todas de Paper Soccer. Dias -6 en el resto: 15 juegos a 4 dias de despublicarse si no cualifican; Sneak Out y Doubloon Rush a 5; Desenfunda, Torre y Scribble v2 a 7. Starter boost 'Claim' en los 23 sin usar (queda 1 de 3, mas el 17 dic); no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial sigue 'Premium Trap', 2,73 mil subs, 6 videos y 6 Shorts (08/12: 22/21).",
       "estado": "en curso",
       "desde": null
     },
