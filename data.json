@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:00:00+01:00",
+  "updatedAt": "2026-12-15T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 164,
+    "partidas": 165,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 85,
+      "partidas": 86,
       "vistas": null
     },
     {
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "14/12: 27 juegos (25 Qualification, 2 Draft, 0 catalogo), sin juegos nuevos. Totales 517 lanzamientos, 164 partidas, 163 cualificadas, 0,57 $ (08/12: 486/159/159/0,57 $); +5 partidas todas de Paper Soccer. Dias -6 en el resto: 15 juegos a 4 dias de despublicarse si no cualifican; Sneak Out y Doubloon Rush a 5; Desenfunda, Torre y Scribble v2 a 7. Starter boost 'Claim' en los 23 sin usar (queda 1 de 3, mas el 17 dic); no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial sigue 'Premium Trap', 2,73 mil subs, 6 videos y 6 Shorts (08/12: 22/21).",
+      "tarea": "15/12: 27 juegos (25 Qualification, 2 Draft, 0 catalogo), sin juegos nuevos. Totales 525 lanzamientos, 165 partidas, 157 cualificadas, 0,57 $ (14/12: 517/164/163/0,57 $); +1 partida (Paper Soccer 86/100, 29 dias). Cualificadas -6: Monster Merge y Burger Boss muestran 0/100. 15 juegos a 3 dias de despublicarse si no cualifican; Sneak Out y Doubloon Rush a 4. Starter boost 'Claim' en 23 sin usar (queda 1 de 3, mas el 17 dic); no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial sigue 'Premium Trap', 2,72 mil subs, 16 videos (10 Shorts + 6 largos).",
       "estado": "en curso",
       "desde": null
     },
