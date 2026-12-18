@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:00:00+01:00",
+  "updatedAt": "2026-12-18T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 167,
+    "partidas": 117,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 87,
+      "partidas": 89,
       "vistas": null
     },
     {
@@ -107,7 +107,7 @@
     {
       "id": "monster-merge",
       "titulo": "Monster Merge",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.02,
       "partidas": 2,
@@ -116,7 +116,7 @@
     {
       "id": "dance-dash",
       "titulo": "Dance Dash",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.17,
       "partidas": 4,
@@ -125,7 +125,7 @@
     {
       "id": "scribble-striker-menus-nuevos",
       "titulo": "Scribble Striker - Menus nuevos",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.03,
       "partidas": 18,
@@ -134,7 +134,7 @@
     {
       "id": "garden-dash",
       "titulo": "Garden Dash",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.01,
       "partidas": 3,
@@ -143,7 +143,7 @@
     {
       "id": "dungeon-delve",
       "titulo": "Dungeon Delve",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 4,
@@ -152,7 +152,7 @@
     {
       "id": "sand-jam",
       "titulo": "Sand Jam",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.02,
       "partidas": 2,
@@ -161,7 +161,7 @@
     {
       "id": "pet-vet",
       "titulo": "Pet Vet",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.03,
       "partidas": 4,
@@ -170,7 +170,7 @@
     {
       "id": "island-tribe",
       "titulo": "Island Tribe",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.04,
       "partidas": 2,
@@ -179,7 +179,7 @@
     {
       "id": "burger-boss",
       "titulo": "Burger Boss",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.01,
       "partidas": 6,
@@ -188,7 +188,7 @@
     {
       "id": "rocket-rescue",
       "titulo": "Rocket Rescue",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.01,
       "partidas": 3,
@@ -197,7 +197,7 @@
     {
       "id": "crowd-clash",
       "titulo": "Crowd Clash",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 1,
@@ -206,7 +206,7 @@
     {
       "id": "snowball-fight",
       "titulo": "Snowball Fight",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.08,
       "partidas": 0,
@@ -215,7 +215,7 @@
     {
       "id": "sculpt-reveal",
       "titulo": "Sculpt & Reveal (Esculpe la Figura)",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 3,
@@ -233,7 +233,7 @@
     {
       "id": "slice-serve",
       "titulo": "Slice & Serve",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 0,
@@ -242,7 +242,7 @@
     {
       "id": "marble-rush",
       "titulo": "Marble Rush",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 0,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "17/12: 27 juegos (25 Qualification, 2 Draft, 0 catalogo), sin juegos nuevos. Totales 539 lanzamientos, 167 partidas, 166 cualificadas, 0,57 $ (16/12: 528/165/165/0,57 $); Paper Soccer 87/100, 27 dias. 15 juegos a 1 dia de despublicarse si no cualifican; Sneak Out y Doubloon Rush a 2. Starter boost: quedan 2 de 3, 'Claim' en 23 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial devolvio 404 tambien hoy (15/12: 'Premium Trap', 2,72 mil subs).",
+      "tarea": "18/12: 27 juegos (10 Qualification, 15 Unpublished, 2 Draft, 0 catalogo). 15 despublicados al cumplirse el plazo. Totales solo Qualification 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily (17/12: 539/167/166/0,57 $ sobre 25 fichas, no comparable); Paper Soccer 89/100, 26 dias. Sneak Out y Doubloon Rush a 1 dia. Starter boost '2 of 2 left', 'Claim' en 8 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
