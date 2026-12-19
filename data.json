@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T11:00:00+01:00",
+  "updatedAt": "2026-12-19T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 117,
+    "partidas": null,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "18/12: 27 juegos (10 Qualification, 15 Unpublished, 2 Draft, 0 catalogo). 15 despublicados al cumplirse el plazo. Totales solo Qualification 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily (17/12: 539/167/166/0,57 $ sobre 25 fichas, no comparable); Paper Soccer 89/100, 26 dias. Sneak Out y Doubloon Rush a 1 dia. Starter boost '2 of 2 left', 'Claim' en 8 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "19/12: sin lectura de panel (Google pide confirmar contrasena; rutina en segundo plano sin Daniel). Ultimo dato real 18/12: 27 juegos (10 Qualification, 15 Unpublished, 2 Draft, 0 catalogo), totales solo Qualification 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily; Paper Soccer 89/100, 26 dias; Sneak Out y Doubloon Rush a 1 dia (sin confirmar hoy si despublicaron). YouTube: Studio inaccesible; @danagamesoficial 404 tambien hoy, verificado. Pendiente que Daniel confirme la sesion de Google.",
       "estado": "en curso",
       "desde": null
     },
