@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:00:00+01:00",
+  "actualizado": "2026-12-20T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
     "mesActual": "2026-12",
@@ -8,7 +8,7 @@
       "playgama": null,
       "youtube": null
     },
-    "nota": "19/12: panel inaccesible en la rutina de las 11:00 — Google pide confirmar la contrasena de la cuenta (pantalla 'Confirm it's you') y Daniel no esta presente en esta rutina en segundo plano, asi que no se pudo leer Playgama ni YouTube Studio (tres intentos de lectura solo lectura, ninguno pulso Claim/boost/Publish again). Sin cifras nuevas hoy: quedan en null/sin datos y se conserva el ultimo dato real del 18/12, fechado como tal. Hace falta que Daniel confirme la sesion en el navegador para que la rutina vuelva a leer los paneles. Ultimo dato real Playgama (18/12): 27 juegos (10 Qualification, 15 Unpublished, 2 Draft, 0 catalogo, 0 revision), totales solo Qualification 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily; Paper Soccer 89/100, 26 dias (ayer). Sneak Out y Doubloon Rush estaban a 1 dia el 18/12: sin panel hoy no se puede confirmar si pasaron a Unpublished. YouTube: sin datos; @danagamesoficial 404 tambien hoy (verificado por lectura directa). Meta 2.500 EUR/mes intacta; mes sin cerrar."
+    "nota": "Playgama 20/12 11:01-11:09 (ayer 19/12 sin lectura: Google pedia confirmar contrasena; hoy la sesion entro directa, solo lectura, sin pulsar Claim/boost/Publish again): 27 juegos (8 Qualification, 17 Unpublished, 2 Draft, 0 catalogo, 0 revision). Sneak Out y Doubloon Rush, a 1 dia el 18/12, ya constan Unpublished con 'Publish again' y aviso 'No activity in the last 30 days. The targets were not met.' Totales solo las 8 fichas Qualification: 358 lanzamientos, 110 partidas, 110 cualificadas, 0,14 $ Daily, likes/dislikes 7/3 (18/12: 385/117/117/0,15 $ sobre 10 fichas; no comparable al salir 2 juegos). Lista My Games (30 dias, suma de celdas visibles, el panel no muestra fila de totales): PLAYS 99, REVENUE 0,08 $. No es total mensual. YouTube: sin datos, Studio sin acceso al canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
@@ -16,7 +16,7 @@
       "titulo": "Heli Rescue Heroes",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwvinpg40y4sli0hgmlku7ov",
-      "sandboxDias": "8 dias restantes",
+      "sandboxDias": "6 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "2/100",
         "tiempoMedio": "1:56",
@@ -25,10 +25,10 @@
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 4,
+      "lanzamientos": 5,
       "partidas": 2,
       "tiempoMedioJuegoSeg": 116,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 8 dias restantes, 4 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 1:56 (objetivo 5:00), anuncios 0.0, objetivos 0/3, Daily 0.0 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 6 dias restantes, 5 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 1:56 (objetivo 5:00), media real 116 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha. Frente al 18/12: lanzamientos 4 -> 5 (+1), partidas 2 sin cambios, dias 8 -> 6.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -36,14 +36,14 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "lifeboat-escape",
       "titulo": "Lifeboat Rescue",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwuwlow40o1eii0he0u33m87",
-      "sandboxDias": "7 dias restantes",
+      "sandboxDias": "5 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "1/100",
         "tiempoMedio": "0:59",
@@ -55,7 +55,7 @@
       "lanzamientos": 8,
       "partidas": 1,
       "tiempoMedioJuegoSeg": 59,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 7 dias restantes, 8 lanzamientos, 1 partidas, 1/100 cualificadas, media cualificacion 0:59 (objetivo 5:00), anuncios 1.0, objetivos 1/3, Daily 0.0 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 5 dias restantes, 8 lanzamientos, 1 partidas, 1/100 cualificadas, media cualificacion 0:59 (objetivo 5:00), media real 59 s, anuncios 1.0, objetivos pendientes 2, Daily 0.0 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 1.0,
@@ -63,14 +63,14 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "giant-crane-simulator",
       "titulo": "Giant Crane",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwuj0oxc048dnr0h8wvza6vt",
-      "sandboxDias": "7 dias restantes",
+      "sandboxDias": "5 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "3/100",
         "tiempoMedio": "1:21",
@@ -82,7 +82,7 @@
       "lanzamientos": 7,
       "partidas": 3,
       "tiempoMedioJuegoSeg": 81,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 7 dias restantes, 7 lanzamientos, 3 partidas, 3/100 cualificadas, media cualificacion 1:21 (objetivo 6:00), anuncios 1.0, objetivos 1/3, Daily 0.01 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 5 dias restantes, 7 lanzamientos, 3 partidas, 3/100 cualificadas, media cualificacion 1:21 (objetivo 6:00), media real 81 s, anuncios 1.0, objetivos pendientes 2, Daily 0.01 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 1.0,
@@ -90,41 +90,41 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.01,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "paper-soccer",
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "26 dias restantes",
+      "sandboxDias": "29 dias restantes",
       "objetivosSandbox": {
-        "partidasCualificadas": "89/100",
-        "tiempoMedio": "3:07",
+        "partidasCualificadas": "91/100",
+        "tiempoMedio": "3:08",
         "tiempoMedioObjetivo": "5:00",
-        "anunciosPorPartida": 0.2,
+        "anunciosPorPartida": 0.19,
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 267,
-      "partidas": 89,
-      "tiempoMedioJuegoSeg": 188,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 26 dias restantes, 267 lanzamientos, 89 partidas, 89/100 cualificadas, media cualificacion 3:07 (objetivo 5:00), anuncios 0.2, objetivos 0/3, Daily 0.05 $. Frente al 17/12: dias 27 -> 26, lanzamientos 262 -> 267 (+5), partidas 87 -> 89 (+2), cualificadas 89/100 (faltan 11), media 3:07, anuncios 0,20. Boost usado; el panel ahora dice '2 of 2 left for your other games'.",
+      "lanzamientos": 273,
+      "partidas": 91,
+      "tiempoMedioJuegoSeg": 189,
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 29 dias restantes, 273 lanzamientos, 91 partidas, 91/100 cualificadas, media cualificacion 3:08 (objetivo 5:00), media real 189 s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $. Sin aviso de moderacion en la ficha. Frente al 18/12 (19/12 sin lectura): lanzamientos 267 -> 273 (+6), partidas 89 -> 91 (+2), cualificadas 91/100 (faltan 9), media 3:07 -> 3:08, anuncios 0,20 -> 0,19, Daily 0,05 $. OJO dias: el panel dice 29 dias restantes, cuando el 18/12 decia 26 (el resto de juegos bajo 2 dias, como tocaba); se registra tal cual se leyo, sin explicacion en el panel. Boost usado; '2 of 2 left for other games'; campanas pasadas 2.",
       "retencionDia1": null,
       "retencionDia7": null,
-      "anunciosPorPartida": 0.2,
+      "anunciosPorPartida": 0.19,
       "anunciosMostrados": null,
       "likes": 6,
       "dislikes": 3,
       "ingresosUSD": 0.05,
-      "starterBoost": "usado en este juego, 2 of 2 left for your other games"
+      "starterBoost": "usado en este juego, 2 of 2 left for other games"
     },
     {
       "id": "vecinos-el-reality-v2",
       "titulo": "Vecinos: El Reality v2",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwpousc40m2jmm0hccbt0nv7",
-      "sandboxDias": "4 dias restantes",
+      "sandboxDias": "2 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "2/100",
         "tiempoMedio": "2:40",
@@ -136,7 +136,7 @@
       "lanzamientos": 6,
       "partidas": 2,
       "tiempoMedioJuegoSeg": 161,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 4 dias restantes, 6 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 2:40 (objetivo 6:00), anuncios 0.0, objetivos 0/3, Daily 0.0 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 2 dias restantes, 6 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 2:40 (objetivo 6:00), media real 161 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -144,14 +144,14 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "desenfunda-y-dispara",
       "titulo": "Desenfunda y Dispara",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwouzn8a1v83m30htds5qvvs",
-      "sandboxDias": "3 dias restantes",
+      "sandboxDias": "1 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "11/100",
         "tiempoMedio": "30:06",
@@ -163,7 +163,7 @@
       "lanzamientos": 43,
       "partidas": 11,
       "tiempoMedioJuegoSeg": 1806,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 3 dias restantes, 43 lanzamientos, 11 partidas, 11/100 cualificadas, media cualificacion 30:06 (objetivo 5:30), anuncios 3.0, objetivos 2/3, Daily 0.07 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 1 dias restantes, 43 lanzamientos, 11 partidas, 11/100 cualificadas, media cualificacion 30:06 (objetivo 5:30), media real 1806 s, anuncios 3.0, objetivos pendientes 1, Daily 0.07 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 3.0,
@@ -171,14 +171,14 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.07,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "torre-de-vecinos",
       "titulo": "Torre de Vecinos",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwpo4pv50lnlmm0hnfzmbdz6",
-      "sandboxDias": "3 dias restantes",
+      "sandboxDias": "1 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "0/100",
         "tiempoMedio": null,
@@ -190,7 +190,7 @@
       "lanzamientos": 12,
       "partidas": 0,
       "tiempoMedioJuegoSeg": null,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 3 dias restantes, 12 lanzamientos, 0 partidas, 0/100 cualificadas, media cualificacion sin datos (objetivo 9:00), anuncios sin datos, objetivos 0/3, Daily 0.01 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 1 dias restantes, 12 lanzamientos, 0 partidas, 0/100 cualificadas, media cualificacion sin datos (objetivo 9:00), media real sin datos s, anuncios sin datos, objetivos pendientes 3, Daily 0.01 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": null,
@@ -198,14 +198,14 @@
       "likes": 1,
       "dislikes": 0,
       "ingresosUSD": 0.01,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "scribble-striker-v2",
       "titulo": "Scribble Striker v2",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwpoph050ugnjx0i9lhg1cu8",
-      "sandboxDias": "3 dias restantes",
+      "sandboxDias": "1 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "0/100",
         "tiempoMedio": null,
@@ -217,7 +217,7 @@
       "lanzamientos": 4,
       "partidas": 0,
       "tiempoMedioJuegoSeg": null,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 3 dias restantes, 4 lanzamientos, 0 partidas, 0/100 cualificadas, media cualificacion sin datos (objetivo 5:00), anuncios sin datos, objetivos 0/3, Daily 0.0 $.",
+      "notaTiempoMedio": "20/12 panel developer (Qualification): 1 dias restantes, 4 lanzamientos, 0 partidas, 0/100 cualificadas, media cualificacion sin datos (objetivo 5:00), media real sin datos s, anuncios sin datos, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": null,
@@ -225,7 +225,7 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
     },
     {
       "id": "the-caretaker",
@@ -252,7 +252,8 @@
       "likes": null,
       "dislikes": null,
       "ingresosUSD": null,
-      "starterBoost": null
+      "starterBoost": null,
+      "notaTiempoMedio": "20/12 panel developer: Draft como 'Caretaker: Night Shift' (antes 'The Caretaker'), PLAYS sin datos, REVENUE 0 $. Sin metricas."
     },
     {
       "id": "rooftop-garden",
@@ -279,14 +280,15 @@
       "likes": null,
       "dislikes": null,
       "ingresosUSD": null,
-      "starterBoost": null
+      "starterBoost": null,
+      "notaTiempoMedio": "20/12 panel developer: Draft como 'Rooftop Rescue' (antes 'Rooftop Garden'), PLAYS sin datos, REVENUE 0 $. Sin metricas."
     },
     {
       "id": "sneak-out",
       "titulo": "Sneak Out",
-      "estado": "sandbox",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwku6ivd0bhlmw0hxcu8x7ox",
-      "sandboxDias": "1 dias restantes",
+      "sandboxDias": null,
       "objetivosSandbox": {
         "partidasCualificadas": "3/100",
         "tiempoMedio": "0:53",
@@ -298,7 +300,7 @@
       "lanzamientos": 11,
       "partidas": 3,
       "tiempoMedioJuegoSeg": 54,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 1 dias restantes, 11 lanzamientos, 3 partidas, 3/100 cualificadas, media cualificacion 0:53 (objetivo 5:00), anuncios 0.66, objetivos 1/3, Daily 0.01 $.",
+      "notaTiempoMedio": "20/12 panel developer: Unpublished (el 18/12 estaba a 1 dia; el 19/12 no hubo lectura). Ficha con boton 'Publish again' (no pulsado) y aviso 'No activity in the last 30 days. The targets were not met.' Metrics > All Time hoy: 11 lanzamientos, 3 partidas, media 47 s, anuncios 0.67, retencion D1 0.0% / D7 0.0%. Lanzamientos/partidas/ingresos se conservan como ultimo dato de ficha Qualification del 18/12 (11 lanzamientos, 3 partidas), que coincide con el All Time de hoy.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.66,
@@ -306,7 +308,7 @@
       "likes": 1,
       "dislikes": 0,
       "ingresosUSD": 0.01,
-      "starterBoost": "sin usar, boton 'Claim' visible (2 of 2 left for other games); no se pulso"
+      "starterBoost": "no aparece (juego Unpublished)"
     },
     {
       "id": "monster-merge",
@@ -662,9 +664,9 @@
     {
       "id": "doubloon-rush",
       "titulo": "Doubloon Rush (Cofre del Doblon)",
-      "estado": "sandbox",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwknbsad0e9aih0hv4hmpn36",
-      "sandboxDias": "1 dias restantes",
+      "sandboxDias": null,
       "objetivosSandbox": {
         "partidasCualificadas": "6/100",
         "tiempoMedio": "6:30",
@@ -676,7 +678,7 @@
       "lanzamientos": 23,
       "partidas": 6,
       "tiempoMedioJuegoSeg": 391,
-      "notaTiempoMedio": "18/12 panel developer (Qualification): 1 dias restantes, 23 lanzamientos, 6 partidas, 6/100 cualificadas, media cualificacion 6:30 (objetivo 5:00), anuncios 0.0, objetivos 1/3, Daily 0.0 $.",
+      "notaTiempoMedio": "20/12 panel developer: Unpublished (el 18/12 estaba a 1 dia; el 19/12 no hubo lectura). Ficha con boton 'Publish again' (no pulsado) y aviso 'No activity in the last 30 days. The targets were not met.' Metrics > All Time hoy: 23 lanzamientos, 6 partidas, media 221 s, anuncios 0.0, retencion D1 0.0% / D7 0.0%. Lanzamientos/partidas/ingresos se conservan como ultimo dato de ficha Qualification del 18/12 (23 lanzamientos, 6 partidas), que coincide con el All Time de hoy.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -684,7 +686,7 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "usado en este juego (Done, campana 17-18 nov), 2 of 2 left for your other games"
+      "starterBoost": "no aparece (juego Unpublished)"
     },
     {
       "id": "slice-serve",
@@ -846,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio no accesible el 19/12 (Google pide confirmar contrasena; rutina en segundo plano sin Daniel). La pagina publica @danagamesoficial devolvio 404 Not Found tambien hoy, verificado por lectura directa, igual que el 16, 17 y 18/12; el 15/12 mostraba 'Premium Trap' (@PremiumTrapTV), 2,72 mil suscriptores y 16 videos. Sin datos publicos; esos Shorts NO cuentan como de Dana Games. Ultimo dato Studio conocido: sin acceso al canal Dana Games (18/12: CaughtOnCameraTV 0 subs, 0 vistas/28d). Pendiente aclarar con Daniel si el canal cambio de nombre o el handle lo tiene otro canal, y que confirme la sesion de Google para recuperar la lectura diaria.",
+  "notaYoutube": "YouTube Studio 20/12: abre CaughtOnCameraTV (0 suscriptores, 0 vistas/28d, 0,0 horas/28d, sin videos); en la lista de canales solo CaughtOnCameraTV (@CaughtOnCameraT) y 'el rey del flow' (@elreydelflow2978), ambos sin suscriptores; sin Dana Games. La pagina publica @danagamesoficial devolvio 404 Not Found tambien hoy, igual que el 16, 17, 18 y 19/12; el 15/12 mostraba 'Premium Trap' (@PremiumTrapTV), 2,72 mil suscriptores y 16 videos. Sin datos publicos; esos Shorts NO cuentan como de Dana Games (shortsPublicados sigue en 0). Pendiente aclarar con Daniel si el canal cambio de nombre o el handle lo tiene otro canal.",
   "totalesPanel": {
     "juegosEnTotal": 27,
-    "juegosEnSandbox": 10,
-    "juegosUnpublished": 15,
+    "juegosEnSandbox": 8,
+    "juegosUnpublished": 17,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 385,
-    "partidas": 117,
-    "partidasCualificadas": 117,
-    "ingresosDailyEarnedUSD": 0.15,
-    "nota": "SIN LECTURA 19/12 (panel inaccesible, ver meta.nota): las cifras de este bloque son el ultimo dato real del 18/12, no de hoy. CAMBIO GRANDE 18/12: 15 juegos pasaron de Qualification a Unpublished al cumplirse el plazo (Monster Merge, Dance Dash, Scribble Striker Menus nuevos, Garden Dash, Dungeon Delve, Sand Jam, Pet Vet, Island Tribe, Burger Boss, Rocket Rescue, Crowd Clash, Snowball Fight, Sculpt & Reveal, Slice & Serve, Marble Rush); quedan 10 en Qualification, 2 Draft (The Caretaker, Rooftop Garden), 0 catalogo, 0 revision. Totales de arriba = SOLO las 10 fichas Qualification: 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily, likes/dislikes 8/3. No comparables con el 17/12 (539/167/166/0,57 $ sobre 25 fichas). Paper Soccer: 26 dias, 267 lanzamientos (+5), 89 partidas (+2), 89/100 (faltan 11), media 3:07, anuncios 0,20, Daily 0,05 $. Torre de Vecinos +1 lanzamiento (12) y Scribble v2 +1 (4), sin partidas nuevas. Sneak Out y Doubloon Rush a 1 dia; Desenfunda/Torre/Scribble v2 a 3, Vecinos a 4, Lifeboat/Giant Crane a 7, Heli a 8. Ningun juego con 3/3; 2/3 solo Desenfunda. Starter boost: el panel ahora dice '2 of 2 left' (ayer '2 of 3'); usado en Paper Soccer y Doubloon Rush, 'Claim' en los otros 8 Qualification; no se pulso. Unpublished: la ficha ya no muestra dias/objetivos/cualificadas/Daily/likes; Metrics > All Time suma 139 lanzamientos y 42 partidas, pero con cifras menores que las fichas del 17/12 en varios juegos (p. ej. Dance Dash 16->10 lanzamientos y 4->0 partidas, Burger Boss 9->1 y 6->0), asi que no se suman al total y cada juego conserva su ultimo dato de ficha. Banner: Monster Merge 'temporarily hidden' sin Publish again; los otros 14 'was unpublished / no activity for 30 days' con 'Publish again' (no pulsado). Lista My Games (30 dias, suma de celdas): PLAYS 112 / REVENUE 0,27 $. Sin juegos nuevos; Metro, Moving Mayhem, Luxury y Paper Soccer Tycoon siguen sin aparecer."
+    "lanzamientos": 358,
+    "partidas": 110,
+    "partidasCualificadas": 110,
+    "ingresosDailyEarnedUSD": 0.14,
+    "nota": "20/12 (19/12 sin lectura por confirmacion de contrasena de Google; hoy sesion directa): 27 juegos, 8 Qualification, 17 Unpublished, 2 Draft, 0 catalogo, 0 revision, sin avisos de moderacion en las fichas Qualification. Sneak Out y Doubloon Rush pasaron a Unpublished (a 1 dia el 18/12), con 'Publish again' y aviso de sin actividad/objetivos no cumplidos; no se pulso. Totales de arriba = SOLO las 8 fichas Qualification: 358 lanzamientos, 110 partidas, 110 cualificadas, 0,14 $ Daily, likes/dislikes 7/3. No comparables con el 18/12 (385/117/117/0,15 $ sobre 10 fichas). Paper Soccer: 273 lanzamientos (+6), 91 partidas (+2), 91/100 (faltan 9), media 3:08, anuncios 0,19, Daily 0,05 $, y el panel dice 29 dias restantes (el 18/12 decia 26; el resto bajo 2 dias: Heli 6, Lifeboat/Giant Crane 5, Vecinos 2, Desenfunda/Torre/Scribble v2 1). Heli +1 lanzamiento (5), sin partidas nuevas; el resto de Qualification sin cambios de partidas. Ningun juego con 3/3 objetivos; Desenfunda a 1 objetivo pendiente y a 1 dia. Starter boost: usado en Paper Soccer ('2 of 2 left for other games'), 'Claim' en los otros 7 Qualification; no se pulso. Unpublished (17): Sneak Out, Monster Merge, Dance Dash, Scribble Striker Menus nuevos, Garden Dash, Dungeon Runner, Sand Fall, Pet Salon, Island Idle, Burger Clicker, Rocket Jump, Crowd City, Snowball Fight, Sculpt Studio, Doubloon Rush, Slice & Serve, Marble Rush (varios con nombre de panel distinto al registrado: Dungeon Delve, Sand Jam, Pet Vet, Island Tribe, Burger Boss, Rocket Rescue, Crowd Clash, Sculpt & Reveal). Draft como 'Caretaker: Night Shift' y 'Rooftop Rescue'. Lista My Games (30 dias, suma de celdas visibles): PLAYS 99 / REVENUE 0,08 $. Sin juegos nuevos (total sigue 27); Metro, Moving Mayhem, Luxury y Paper Soccer Tycoon siguen sin aparecer en la lista de 27."
   }
 }

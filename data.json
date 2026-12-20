@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T11:00:00+01:00",
+  "updatedAt": "2026-12-20T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": null,
+    "partidas": 110,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 89,
+      "partidas": 91,
       "vistas": null
     },
     {
@@ -98,7 +98,7 @@
     {
       "id": "sneak-out",
       "titulo": "Sneak Out",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.01,
       "partidas": 3,
@@ -224,7 +224,7 @@
     {
       "id": "doubloon-rush",
       "titulo": "Doubloon Rush (Cofre del Doblon)",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 6,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "19/12: sin lectura de panel (Google pide confirmar contrasena; rutina en segundo plano sin Daniel). Ultimo dato real 18/12: 27 juegos (10 Qualification, 15 Unpublished, 2 Draft, 0 catalogo), totales solo Qualification 385 lanzamientos, 117 partidas, 117 cualificadas, 0,15 $ Daily; Paper Soccer 89/100, 26 dias; Sneak Out y Doubloon Rush a 1 dia (sin confirmar hoy si despublicaron). YouTube: Studio inaccesible; @danagamesoficial 404 tambien hoy, verificado. Pendiente que Daniel confirme la sesion de Google.",
+      "tarea": "20/12: 27 juegos (8 Qualification, 17 Unpublished, 2 Draft, 0 catalogo). Sneak Out y Doubloon Rush despublicados (confirmado; 19/12 sin lectura por contrasena de Google). Totales solo Qualification 358 lanzamientos, 110 partidas, 110 cualificadas, 0,14 $ Daily (18/12: 385/117/117/0,15 $ sobre 10 fichas, no comparable); Paper Soccer 91/100 (faltan 9), panel dice 29 dias. Desenfunda/Torre/Scribble v2 a 1 dia. Starter boost 'Claim' en 7 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
