@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:00:00+01:00",
+  "updatedAt": "2026-12-21T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 110,
+    "partidas": 100,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 91,
+      "partidas": 92,
       "vistas": null
     },
     {
@@ -71,7 +71,7 @@
     {
       "id": "desenfunda-y-dispara",
       "titulo": "Desenfunda y Dispara",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.07,
       "partidas": 11,
@@ -80,7 +80,7 @@
     {
       "id": "torre-de-vecinos",
       "titulo": "Torre de Vecinos",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.01,
       "partidas": 0,
@@ -89,7 +89,7 @@
     {
       "id": "scribble-striker-v2",
       "titulo": "Scribble Striker v2",
-      "estado": "desarrollo",
+      "estado": "unpublished",
       "portada": null,
       "facturacion": 0.0,
       "partidas": 0,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "20/12: 27 juegos (8 Qualification, 17 Unpublished, 2 Draft, 0 catalogo). Sneak Out y Doubloon Rush despublicados (confirmado; 19/12 sin lectura por contrasena de Google). Totales solo Qualification 358 lanzamientos, 110 partidas, 110 cualificadas, 0,14 $ Daily (18/12: 385/117/117/0,15 $ sobre 10 fichas, no comparable); Paper Soccer 91/100 (faltan 9), panel dice 29 dias. Desenfunda/Torre/Scribble v2 a 1 dia. Starter boost 'Claim' en 7 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "21/12: 27 juegos (5 Qualification, 20 Unpublished, 2 Draft, 0 catalogo). Desenfunda, Torre de Vecinos y Scribble Striker v2 despublicados. Totales solo Qualification 303 lanzamientos, 100 partidas, 99 cualificadas, 0,06 $ Daily (20/12: 358/110/110/0,14 $ sobre 8 fichas, no comparable); Paper Soccer 92 partidas (+1), 91/100 (faltan 9), 28 dias. Vecinos v2 a 1 dia. Starter boost 'Claim' en 4 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
