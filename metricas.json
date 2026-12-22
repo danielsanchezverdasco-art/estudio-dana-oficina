@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T11:00:00+01:00",
+  "actualizado": "2026-12-22T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
     "mesActual": "2026-12",
@@ -8,7 +8,7 @@
       "playgama": null,
       "youtube": null
     },
-    "nota": "Playgama 21/12 10:58-11:06 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again): 27 juegos (5 Qualification, 20 Unpublished, 2 Draft, 0 catalogo, 0 revision). Desenfunda, Torre de Vecinos y Scribble Striker v2, a 1 dia el 20/12, ya constan Unpublished con 'Publish again' y aviso de sin actividad en 30 dias/objetivos no cumplidos. Totales solo las 5 fichas Qualification: 303 lanzamientos, 100 partidas, 99 cualificadas, 0,06 $ Daily, likes/dislikes 6/3 (20/12: 358/110/110/0,14 $ sobre 8 fichas; no comparable al salir 3 juegos). Lista My Games (30 dias, suma de celdas visibles, el panel no muestra fila de totales): PLAYS 91, REVENUE 0,03 $. No es total mensual. YouTube: sin datos, Studio sin acceso al canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
+    "nota": "Playgama 22/12 10:58-11:03 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again): 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo, 0 revision). Vecinos: El Reality v2, a 1 dia el 21/12, ya consta Unpublished. Totales solo las 4 fichas Qualification: 301 lanzamientos, 98 partidas, 98 cualificadas, 0,06 $ Daily, likes/dislikes 6/3 (21/12: 303/100/99/0,06 $ sobre 5 fichas; no comparable al salir Vecinos v2). Lista My Games (30 dias, suma de celdas visibles, el panel no muestra fila de totales): PLAYS 86, REVENUE 0,01 $. No es total mensual. YouTube: sin datos, Studio sin acceso al canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
@@ -16,7 +16,7 @@
       "titulo": "Heli Rescue Heroes",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwvinpg40y4sli0hgmlku7ov",
-      "sandboxDias": "5 dias restantes",
+      "sandboxDias": "4 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "2/100",
         "tiempoMedio": "1:56",
@@ -28,7 +28,7 @@
       "lanzamientos": 5,
       "partidas": 2,
       "tiempoMedioJuegoSeg": 116,
-      "notaTiempoMedio": "21/12 panel developer (Qualification): 5 dias restantes, 5 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 1:56 (objetivo 5:00), media real 116 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha.",
+      "notaTiempoMedio": "22/12 panel developer (Qualification, nombre en panel 'Heli Rescue Heroes'): 4 dias restantes, 5 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 1:56 (objetivo 5:00), media real 116 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha. Aviso en ficha: quedan 4 dias para alcanzar 3 objetivos o el juego se despublicara. Sin partidas nuevas frente al 21/12.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -43,7 +43,7 @@
       "titulo": "Lifeboat Rescue",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwuwlow40o1eii0he0u33m87",
-      "sandboxDias": "4 dias restantes",
+      "sandboxDias": "3 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "1/100",
         "tiempoMedio": "0:59",
@@ -55,7 +55,7 @@
       "lanzamientos": 8,
       "partidas": 1,
       "tiempoMedioJuegoSeg": 59,
-      "notaTiempoMedio": "21/12 panel developer (Qualification): 4 dias restantes, 8 lanzamientos, 1 partidas, 1/100 cualificadas, media cualificacion 0:59 (objetivo 5:00), media real 59 s, anuncios 1.0, objetivos pendientes 2, Daily 0.0 $. Sin aviso de moderacion en la ficha.",
+      "notaTiempoMedio": "22/12 panel developer (Qualification, nombre en panel 'Lifeboat Rescue'): 3 dias restantes, 8 lanzamientos, 1 partidas, 1/100 cualificadas, media cualificacion 0:59 (objetivo 5:00), media real 59 s, anuncios 1.0, objetivos pendientes 2, Daily 0.0 $. Sin aviso de moderacion en la ficha. Aviso en ficha: quedan 3 dias para alcanzar 2 objetivos o el juego se despublicara. Sin partidas nuevas frente al 21/12.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 1.0,
@@ -70,7 +70,7 @@
       "titulo": "Giant Crane",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwuj0oxc048dnr0h8wvza6vt",
-      "sandboxDias": "4 dias restantes",
+      "sandboxDias": "3 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "3/100",
         "tiempoMedio": "1:21",
@@ -82,7 +82,7 @@
       "lanzamientos": 7,
       "partidas": 3,
       "tiempoMedioJuegoSeg": 81,
-      "notaTiempoMedio": "21/12 panel developer (Qualification): 4 dias restantes, 7 lanzamientos, 3 partidas, 3/100 cualificadas, media cualificacion 1:21 (objetivo 6:00), media real 81 s, anuncios 1.0, objetivos pendientes 2, Daily 0.01 $. Sin aviso de moderacion en la ficha.",
+      "notaTiempoMedio": "22/12 panel developer (Qualification, nombre en panel 'Giant Crane'): 3 dias restantes, 7 lanzamientos, 3 partidas, 3/100 cualificadas, media cualificacion 1:21 (objetivo 6:00), media real 81 s, anuncios 1.0, objetivos pendientes 2, Daily 0.01 $. Sin aviso de moderacion en la ficha. Aviso en ficha: quedan 3 dias para alcanzar 2 objetivos o el juego se despublicara. Sin partidas nuevas frente al 21/12.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 1.0,
@@ -97,19 +97,19 @@
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "28 dias restantes",
+      "sandboxDias": "27 dias restantes",
       "objetivosSandbox": {
-        "partidasCualificadas": "91/100",
-        "tiempoMedio": "3:08",
+        "partidasCualificadas": "92/100",
+        "tiempoMedio": "3:07",
         "tiempoMedioObjetivo": "5:00",
         "anunciosPorPartida": 0.19,
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 277,
+      "lanzamientos": 281,
       "partidas": 92,
       "tiempoMedioJuegoSeg": 187,
-      "notaTiempoMedio": "21/12 panel developer (Qualification): 28 dias restantes, 277 lanzamientos, 92 partidas, 91/100 cualificadas, media cualificacion 3:08 (objetivo 5:00), media real 187 s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $. Sin aviso de moderacion en la ficha. Frente al 20/12: lanzamientos 273 -> 277 (+4), partidas 91 -> 92 (+1) pero cualificadas siguen 91/100 (faltan 9), media 3:08, anuncios 0,19, Daily 0,05 $, dias 29 -> 28. Boost usado; '2 of 2 left for other games'; Share 1 of 2 left; campanas pasadas 2. Lista 30d: plays 74, revenue 0,01 $.",
+      "notaTiempoMedio": "22/12 panel developer (Qualification, nombre en panel 'Paper Soccer'): 27 dias restantes, 281 lanzamientos, 92 partidas, 92/100 cualificadas, media cualificacion 3:07 (objetivo 5:00), media real 187 s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $. Sin aviso de moderacion en la ficha. Frente al 21/12: lanzamientos 277 -> 281 (+4), partidas 92 (sin cambio) y cualificadas 91 -> 92/100 (faltan 8), media 3:08 -> 3:07, anuncios 0,19, Daily 0,05 $, dias 28 -> 27. Boost usado; '2 of 2 left for other games'; Share 1 of 2 left. Lista 30d: plays 68, revenue 0,01 $.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.19,
@@ -122,9 +122,9 @@
     {
       "id": "vecinos-el-reality-v2",
       "titulo": "Vecinos: El Reality v2",
-      "estado": "sandbox",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwpousc40m2jmm0hccbt0nv7",
-      "sandboxDias": "1 dias restantes",
+      "sandboxDias": null,
       "objetivosSandbox": {
         "partidasCualificadas": "2/100",
         "tiempoMedio": "2:40",
@@ -136,7 +136,7 @@
       "lanzamientos": 6,
       "partidas": 2,
       "tiempoMedioJuegoSeg": 161,
-      "notaTiempoMedio": "21/12 panel developer (Qualification): 1 dias restantes, 6 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 2:40 (objetivo 6:00), media real 161 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha. A 1 dia de despublicarse si no cualifica (2/100). Sin partidas nuevas frente al 20/12.",
+      "notaTiempoMedio": "22/12 panel developer: Unpublished como 'Vecinos: El Reality v2' (el 21/12 estaba a 1 dia, 2/100). Lista 30d hoy: plays 4, revenue 0 $. Lanzamientos/partidas/ingresos se conservan como ultimo dato de ficha Qualification del 21/12 (6 lanzamientos, 2 partidas). No se pulso Publish again.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -144,7 +144,7 @@
       "likes": 0,
       "dislikes": 0,
       "ingresosUSD": 0.0,
-      "starterBoost": "sin usar, boton 'Claim' visible; no se pulso"
+      "starterBoost": "no aparece (juego Unpublished)"
     },
     {
       "id": "desenfunda-y-dispara",
@@ -253,7 +253,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "21/12 panel developer: Draft como 'The Caretaker', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "22/12 panel developer: Draft como 'The Caretaker', PLAYS sin datos, REVENUE 0 $. Sin metricas ni avisos."
     },
     {
       "id": "rooftop-garden",
@@ -281,7 +281,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "21/12 panel developer: Draft como 'Rooftop Runner: City Chase', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "22/12 panel developer: Draft como 'Rooftop Garden', PLAYS sin datos, REVENUE 0 $. Sin metricas ni avisos."
     },
     {
       "id": "sneak-out",
@@ -848,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio 21/12: abre CaughtOnCameraTV (0 suscriptores, 0 vistas/28d, 0,0 horas/28d); en la lista de canales solo CaughtOnCameraTV (@CaughtOnCameraT) y 'el rey del flow' (@elreydelflow2978), ambos sin suscriptores; sin Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy, igual que el 16, 17, 18, 19 y 20/12; el 15/12 mostraba 'Premium Trap' (@PremiumTrapTV), 2,72 mil suscriptores y 16 videos. Sin datos publicos; esos Shorts NO cuentan como de Dana Games (shortsPublicados sigue en 0). Pendiente aclarar con Daniel si el canal cambio de nombre o el handle lo tiene otro canal.",
+  "notaYoutube": "YouTube Studio 22/12: abre CaughtOnCameraTV (@CaughtOnCameraT, 0 suscriptores, 0 vistas/28d, 0,0 horas/28d); en la lista de canales solo CaughtOnCameraTV y 'el rey del flow' (@elreydelflow2978), ambos sin suscriptores; sin Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy, igual que del 16 al 21/12; el 15/12 mostraba 'Premium Trap' (@PremiumTrapTV), 2,72 mil suscriptores y 16 videos. Sin datos publicos; esos Shorts NO cuentan como de Dana Games (shortsPublicados sigue en 0). Pendiente aclarar con Daniel si el canal cambio de nombre o el handle lo tiene otro canal.",
   "totalesPanel": {
     "juegosEnTotal": 27,
-    "juegosEnSandbox": 5,
-    "juegosUnpublished": 20,
+    "juegosEnSandbox": 4,
+    "juegosUnpublished": 21,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 303,
-    "partidas": 100,
-    "partidasCualificadas": 99,
+    "lanzamientos": 301,
+    "partidas": 98,
+    "partidasCualificadas": 98,
     "ingresosDailyEarnedUSD": 0.06,
-    "nota": "21/12 (lectura 10:58-11:06, sesion directa, solo lectura): 27 juegos, 5 Qualification, 20 Unpublished, 2 Draft, 0 catalogo, 0 revision, sin avisos de moderacion/Sandbox. Desenfunda, Torre de Vecinos y Scribble Striker v2 pasaron a Unpublished (a 1 dia el 20/12), con 'Publish again' y aviso de sin actividad/objetivos no cumplidos; no se pulso. Totales de arriba = SOLO las 5 fichas Qualification: 303 lanzamientos, 100 partidas, 99 cualificadas, 0,06 $ Daily, likes/dislikes 6/3. No comparables con el 20/12 (358/110/110/0,14 $ sobre 8 fichas). Paper Soccer: 277 lanzamientos (+4), 92 partidas (+1), cualificadas siguen 91/100 (faltan 9), media 3:08, anuncios 0,19, Daily 0,05 $, 28 dias restantes. El resto de Qualification sin partidas nuevas; Vecinos v2 a 1 dia (2/100), Heli 5 dias, Lifeboat/Giant Crane 4 dias. Ningun juego con 3/3 objetivos. Starter boost: usado en Paper Soccer ('2 of 2 left for other games'), 'Claim' en los otros 4 Qualification; no se pulso. Unpublished (20) con nombres de panel de hoy: Desenfunda — El Duelo, Torre de Vecinos, Scribble Striker v2, Sneak & Steal: Jewel Heist, Monster Merge Defense, Dance Floor Chaos, Scribble Striker: Menus, Garden Guardian, Dungeon Dash: Trap Runner, Sand Art Studio 3D, Pet Salon Tycoon, Island Empire Builder, Burger Rush: Kitchen Chaos, Rocket Rescue Mission, Crowd City Battle, Snowball Fight Arena, Sculpt & Shape 3D, Doubloon Dash: Pirate Cove, Slice & Serve, Marble Rush: Maze Master (varios con nombre de panel distinto al registrado; ids sin cambiar). Draft como 'The Caretaker' y 'Rooftop Runner: City Chase'. Lista My Games (30 dias, suma de celdas visibles): PLAYS 91 / REVENUE 0,03 $. Sin juegos nuevos (total sigue 27); Metro, Moving Mayhem, Luxury y Paper Soccer Tycoon siguen sin aparecer en la lista de 27."
+    "nota": "22/12 (lectura 10:58-11:03, sesion directa, solo lectura): 27 juegos, 4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo, 0 revision, sin avisos de moderacion/Sandbox salvo los de cualificacion en ficha. Vecinos: El Reality v2 paso a Unpublished (a 1 dia el 21/12); no se pulso Publish again. Totales de arriba = SOLO las 4 fichas Qualification: 301 lanzamientos, 98 partidas, 98 cualificadas, 0,06 $ Daily, likes/dislikes 6/3. No comparables con el 21/12 (303/100/99/0,06 $ sobre 5 fichas). Paper Soccer: 281 lanzamientos (+4), 92 partidas (sin cambio), cualificadas 92/100 (faltan 8), media 3:07, anuncios 0,19, Daily 0,05 $, 27 dias restantes. El resto de Qualification sin partidas nuevas; Heli Rescue Heroes 4 dias (2/100), Lifeboat Rescue y Giant Crane 3 dias (1/100 y 3/100), con aviso de despublicacion si no alcanzan sus objetivos. Ningun juego con 3/3 objetivos. Starter boost: usado en Paper Soccer ('2 of 2 left for other games'), 'Claim' en los otros 3 Qualification; no se pulso. Unpublished (21) con nombres de panel de hoy: Vecinos: El Reality v2, Desenfunda o Muere, La Torre de Noche, Scribble Tower Defense v2, Sneak Out, Monster Hunter, Dance Star, Scribble Tower Defense - Menus, Garden Defense, Dungeon Runner, Sand Box, Pet Rescue, Island Survivor, Burger Rush, Rocket Rush, Crowd Runner, Snowball.io, Sculpt 3D, Doubloon, Slice & Serve, Marble Rush (varios con nombre de panel distinto al registrado; ids sin cambiar). Draft como 'The Caretaker' y 'Rooftop Garden'. Lista My Games (30 dias, suma de celdas visibles): PLAYS 86 / REVENUE 0,01 $. Sin juegos nuevos (total sigue 27); Metro, Moving Mayhem, Luxury y Paper Soccer Tycoon siguen sin aparecer en la lista de 27."
   }
 }
