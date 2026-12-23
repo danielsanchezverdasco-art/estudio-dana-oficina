@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:00:00+01:00",
+  "updatedAt": "2026-12-23T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
@@ -1129,7 +1129,7 @@
     },
     {
       "equipo": "Fútbol de papel",
-      "tarea": "En Qualification de Playgama, 30 dias restantes el 14/12 (renovado: 'Updated 1h ago'). 251 lanzamientos, 85 partidas, 84/100 cualificadas; media 2:51 (real 3m 11s; objetivo 5:00); 0,21 anuncios/partida (objetivo 0,30). Daily Earned 0,05 $. Campanas Past 2 (Shared posts 19 gameplays y Starter boost 5, Done). Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
+      "tarea": "En Qualification de Playgama, 26 dias restantes el 23/12. 283 lanzamientos, 92 partidas, 92/100 cualificadas (faltan 8); media 3:07 (objetivo 5:00); 0,19 anuncios/partida (objetivo 0,30). Daily Earned 0,05 $. Sin partidas nuevas el 23/12 (+2 lanzamientos). Panel: https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
       "estado": "en curso",
       "desde": null
     },
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "22/12: 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo). Vecinos: El Reality v2 despublicado. Totales solo Qualification 301 lanzamientos, 98 partidas, 98 cualificadas, 0,06 $ Daily (21/12: 303/100/99/0,06 $ sobre 5 fichas, no comparable); Paper Soccer 92 partidas, 92/100 (faltan 8), 27 dias. Heli 4 dias, Lifeboat/Giant Crane 3 dias. Starter boost 'Claim' en 3 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "23/12: 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo), sin juegos nuevos ni despublicaciones nuevas. Totales solo Qualification 303 lanzamientos, 98 partidas, 98 cualificadas, 0,06 $ Daily (22/12: 301/98/98/0,06 $); sin partidas nuevas. Heli Rescue Heroes a 3 dias y Lifeboat Rescue/Giant Crane a 2 dias de despublicarse si no cualifican; no se pulso ningun boost. YouTube: Studio sin Dana Games; @danagamesoficial 404.",
       "estado": "en curso",
       "desde": null
     },
