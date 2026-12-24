@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:00:00+01:00",
+  "updatedAt": "2026-12-24T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 98,
+    "partidas": 99,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 92,
+      "partidas": 93,
       "vistas": null
     },
     {
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "22/12: 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo). Vecinos: El Reality v2 despublicado. Totales solo Qualification 301 lanzamientos, 98 partidas, 98 cualificadas, 0,06 $ Daily (21/12: 303/100/99/0,06 $ sobre 5 fichas, no comparable); Paper Soccer 92 partidas, 92/100 (faltan 8), 27 dias. Heli 4 dias, Lifeboat/Giant Crane 3 dias. Starter boost 'Claim' en 3 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "24/12: 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo). Totales solo Qualification 305 lanzamientos, 99 partidas, 99 cualificadas, 0,06 $ Daily (22/12: 301/98/98/0,06 $; sin rutina el 23/12); Paper Soccer 93 partidas, 93/100 (faltan 7), 33 dias segun panel. Heli 2 dias, Lifeboat/Giant Crane 1 dia. Starter boost 'Claim' en 3 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
