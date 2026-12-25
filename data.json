@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:00:00+01:00",
+  "updatedAt": "2026-12-25T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 99,
+    "partidas": 95,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "24/12: 27 juegos (4 Qualification, 21 Unpublished, 2 Draft, 0 catalogo). Totales solo Qualification 305 lanzamientos, 99 partidas, 99 cualificadas, 0,06 $ Daily (22/12: 301/98/98/0,06 $; sin rutina el 23/12); Paper Soccer 93 partidas, 93/100 (faltan 7), 33 dias segun panel. Heli 2 dias, Lifeboat/Giant Crane 1 dia. Starter boost 'Claim' en 3 sin usar; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "25/12: 25 juegos (2 Qualification, 21 Unpublished, 2 Draft, 0 catalogo). Totales solo Qualification 293 lanzamientos, 95 partidas, 95 cualificadas, 0,05 $ Daily (24/12: 305/99/99/0,06 $ con 4 Qualification; Lifeboat y Giant Crane a Unpublished); Paper Soccer 93 partidas, 93/100 (faltan 7), 32 dias. Heli 1 dia. Starter boost 'Claim' en Heli; no se pulso. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
