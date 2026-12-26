@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T11:00:00+01:00",
+  "actualizado": "2026-12-26T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
     "mesActual": "2026-12",
@@ -8,15 +8,15 @@
       "playgama": null,
       "youtube": null
     },
-    "nota": "Playgama 25/12 10:57-11:00 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again): 25 juegos (2 Qualification, 21 Unpublished, 2 Draft, 0 catalogo, 0 revision). Totales solo las 2 fichas Qualification: 293 lanzamientos, 95 partidas, 95 cualificadas, 0,05 $ Daily, likes/dislikes 6/3. Bajada frente al 24/12 (305/99/99/0,06 $) por alcance: Lifeboat Rescue y Giant Crane salieron de Qualification a Unpublished. Lista My Games: PLAYS 32 y REVENUE 0 $ sumando celdas visibles (encabezado sin '30d' visible; alcance distinto al de las fichas). No es total mensual. YouTube: sin datos, Studio sin acceso al canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
+    "nota": "Playgama 26/12 10:57-11:01 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again; lista re-verificada tras recargar): 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible). Totales solo la ficha Qualification (Paper Soccer): 288 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3. Bajada frente al 25/12 (293/95/95/0,05 $ con 2 Qualification) por alcance: Heli Rescue Heroes paso a Unpublished. Lista My Games ('All data from last 30 days'): PLAYS 32 (Paper Soccer 21 + Scribble Striker Menus nuevos 8 + Slice & Serve 3; 24 celdas sin datos) y REVENUE 0 $ (25 celdas $0, Draft sin datos); alcance distinto al de la ficha. No es total mensual. YouTube: sin datos, Studio sin canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
       "id": "helicopter-rescue",
       "titulo": "Heli Rescue Heroes",
-      "estado": "sandbox",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwvinpg40y4sli0hgmlku7ov",
-      "sandboxDias": "1 dias restantes",
+      "sandboxDias": null,
       "objetivosSandbox": {
         "partidasCualificadas": "2/100",
         "tiempoMedio": "1:56",
@@ -28,7 +28,7 @@
       "lanzamientos": 5,
       "partidas": 2,
       "tiempoMedioJuegoSeg": 116,
-      "notaTiempoMedio": "25/12 panel developer (Qualification, nombre en panel 'Heli Rescue Heroes'): 1 dias restantes, 5 lanzamientos, 2 partidas, 2/100 cualificadas, media cualificacion 1:56 (objetivo 5:00), media real 116 s, anuncios 0.0, objetivos pendientes 3, Daily 0.0 $. Sin aviso de moderacion en la ficha. Aviso en ficha: queda 1 dia para alcanzar los objetivos o el juego se despublicara. Sin partidas nuevas frente al 24/12 (2/100). Lista: PLAYS 3, REVENUE 0 $.",
+      "notaTiempoMedio": "26/12 panel developer: Unpublished como 'Heli Rescue Heroes' (el 25/12 estaba en Qualification con 1 dia restante y aviso de despublicacion, 2/100); lista PLAYS sin datos, REVENUE 0 $. Sin ficha de Qualification hoy; ultimas cifras las del 25/12.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.0,
@@ -97,7 +97,7 @@
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "32 dias restantes",
+      "sandboxDias": "31 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "93/100",
         "tiempoMedio": "3:05",
@@ -109,7 +109,7 @@
       "lanzamientos": 288,
       "partidas": 93,
       "tiempoMedioJuegoSeg": 186,
-      "notaTiempoMedio": "25/12 panel developer (Qualification, nombre en panel 'Paper Soccer'): 32 dias restantes, 288 lanzamientos, 93 partidas, 93/100 cualificadas, media cualificacion 3:05 (objetivo 5:00), media real 186 s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $. Sin aviso de moderacion en la ficha. Frente al 24/12: lanzamientos 285 -> 288 (+3), partidas 93 y cualificadas 93/100 sin cambio (faltan 7), media 3:05, anuncios 0,19, Daily 0,05 $, dias 33 -> 32. Campana social del boost Running, ~19/~100 gameplays, termina el 27/12. Boost usado; '2 of 2 left'. Lista: PLAYS 21, REVENUE 0 $ (alcance distinto al de la ficha).",
+      "notaTiempoMedio": "26/12 panel developer (Qualification, 'Paper Soccer'): 31 dias restantes, 288 lanzamientos, 93 partidas, 93/100 cualificadas, media cualificacion 3:05 (objetivo 5:00), media real 3m 6s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $, likes/dislikes 6/3. Sin aviso de moderacion en la ficha. Frente al 25/12: lanzamientos 288, partidas 93 y cualificadas 93/100 sin cambio (faltan 7), dias 32 -> 31. Campana social del boost Running, ~19/~100 gameplays, termina el 27/12. Boost usado; '2 of 2 left'. Lista (30 dias): PLAYS 21, REVENUE 0 $ (alcance distinto al de la ficha).",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.19,
@@ -253,7 +253,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "25/12 panel developer: Draft como 'Caretaker of Memory', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "26/12 panel developer: Draft como 'The Caretaker', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
     },
     {
       "id": "rooftop-garden",
@@ -281,7 +281,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "25/12 panel developer: Draft como 'Rooftop Runners', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "26/12 panel developer: Draft como 'Rooftop Garden', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
     },
     {
       "id": "sneak-out",
@@ -691,7 +691,7 @@
     {
       "id": "slice-serve",
       "titulo": "Slice & Serve",
-      "estado": "no aparece en el panel",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwkmwy2g0diiih0hp6l1s8ee",
       "sandboxDias": null,
       "objetivosSandbox": {
@@ -705,7 +705,7 @@
       "lanzamientos": 4,
       "partidas": 0,
       "tiempoMedioJuegoSeg": null,
-      "notaTiempoMedio": "25/12 panel developer: no aparece en la lista de 25 juegos (el 24/12 estaba entre los 27 como Unpublished). Sin cifras hoy.",
+      "notaTiempoMedio": "26/12 panel developer: Unpublished como 'Slice & Serve' (vuelve a aparecer en la lista de 27 tras no aparecer el 25/12); lista PLAYS 3, REVENUE 0 $. Sin ficha de Qualification hoy.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": null,
@@ -718,7 +718,7 @@
     {
       "id": "marble-rush",
       "titulo": "Marble Rush",
-      "estado": "no aparece en el panel",
+      "estado": "unpublished",
       "panel": "https://developer.playgama.com/applications/game/cmwkmqdek0anth30hfhklz1pv",
       "sandboxDias": null,
       "objetivosSandbox": {
@@ -732,7 +732,7 @@
       "lanzamientos": 4,
       "partidas": 0,
       "tiempoMedioJuegoSeg": null,
-      "notaTiempoMedio": "25/12 panel developer: no aparece en la lista de 25 juegos (el 24/12 estaba entre los 27 como Unpublished). Sin cifras hoy.",
+      "notaTiempoMedio": "26/12 panel developer: Unpublished como 'Marble Rush' (vuelve a aparecer en la lista de 27 tras no aparecer el 25/12); lista PLAYS sin datos, REVENUE 0 $. Sin ficha de Qualification hoy.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": null,
@@ -848,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio 25/12: Dana Games no aparece entre los canales de la cuenta; el selector muestra 'ASI CAMBIO' (@AsiCambioTV, seleccionado, sin suscriptores; 0 vistas y 0,0 horas en 28 dias) y 'ROASTED LIVE' (@RoastedLiveClips, 1 suscriptor), ninguno es Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy. Sin cifras de suscriptores, vistas ni Shorts de Dana Games; shortsPublicados sigue sin datos de Studio. Pendiente aclarar con Daniel el canal.",
+  "notaYoutube": "YouTube Studio 26/12: Dana Games no aparece entre los canales de la cuenta; el selector muestra 'ASI CAMBIO' (@AsiCambioTV, 7 suscriptores) y 'ROASTED LIVE' (@RoastedLiveClips, 3 suscriptores), ninguno es Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy. Sin cifras de suscriptores, vistas ni Shorts de Dana Games; shortsPublicados sigue sin datos de Studio. Pendiente aclarar con Daniel el canal.",
   "totalesPanel": {
-    "juegosEnTotal": 25,
-    "juegosEnSandbox": 2,
-    "juegosUnpublished": 21,
+    "juegosEnTotal": 27,
+    "juegosEnSandbox": 1,
+    "juegosUnpublished": 24,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 293,
-    "partidas": 95,
-    "partidasCualificadas": 95,
+    "lanzamientos": 288,
+    "partidas": 93,
+    "partidasCualificadas": 93,
     "ingresosDailyEarnedUSD": 0.05,
-    "nota": "25/12 (lectura 10:57-11:00, sesion directa, solo lectura): 25 juegos, 2 Qualification, 21 Unpublished, 2 Draft, 0 catalogo, 0 revision, sin avisos de moderacion salvo el de cualificacion de Heli Rescue Heroes (1 dia). Totales de arriba = SOLO las 2 fichas Qualification: 293 lanzamientos, 95 partidas, 95 cualificadas, 0,05 $ Daily, likes/dislikes 6/3 (24/12: 305/99/99/0,06 $ con 4 Qualification; la bajada es por alcance, Lifeboat Escape Room y Giant Crane Mayhem pasaron a Unpublished). Paper Soccer: 288 lanzamientos (+3), 93 partidas y 93/100 sin cambio (faltan 7), media 3:05, anuncios 0,19, Daily 0,05 $, 32 dias restantes, campana Running ~19/~100 hasta el 27/12. Heli Rescue Heroes: 5 lanzamientos, 2 partidas, 2/100, media 1:56, anuncios 0,00, 1 dia restante con aviso de despublicacion. Ningun juego con 3/3 objetivos. Starter boost: usado en Paper Soccer ('2 of 2 left'), 'Claim' en Heli; no se pulso. Unpublished (21) con nombres de panel de hoy: Lifeboat Escape Room, Giant Crane Mayhem, Vecinos del Edificio v2, Desenfunda o Muere, Torre de Fuego, Scribble Defense v2, Sneak and Snatch, Monster Truck Jam, Dance Floor King, Scribble Defense: Menus, Garden Defender, Dungeon Keeper, Sand Castle Tycoon, Pet Shelter Manager, Island Survivor, Burger Empire, Rocket Launch Simulator, Crowd Runner, Snowball Fight, Sculpt Master, Doubloon Divers. Draft: Caretaker of Memory y Rooftop Runners. Slice & Serve y Marble Rush ya no aparecen (total 27 -> 25). Lista My Games: PLAYS 32 / REVENUE 0 $ sumando celdas visibles, identica tras recargar; encabezado sin '30d' visible y alcance distinto al de las fichas (Paper Soccer 21 en lista frente a 93 en ficha)."
+    "nota": "26/12 (lectura 10:57-11:01, sesion directa, solo lectura, lista re-verificada tras recargar): 27 juegos, 1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible, sin avisos de moderacion visibles en lista ni en la ficha de Paper Soccer (no se abrieron fichas Unpublished/Draft). Totales de arriba = SOLO la ficha Qualification: 288 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3 (25/12: 293/95/95/0,05 $ con 2 Qualification; la bajada es por alcance, Heli Rescue Heroes paso a Unpublished). Paper Soccer: 288 lanzamientos, 93 partidas y 93/100 sin cambio (faltan 7), media 3:05, anuncios 0,19, Daily 0,05 $, 31 dias restantes, campana Running ~19/~100 hasta el 27/12, boost usado ('2 of 2 left'). Unpublished (24) con nombres de panel de hoy: Heli Rescue Heroes, Lifeboat Rescue, Giant Crane Mayhem, Vecinos: El Reality v2, Desenfunda Primero, Torre de Equilibrio, Scribble Striker v2, Sneak Out!, Monster Merge Arena, Dance Dash Arena, Scribble Striker - Menus nuevos, Garden Dash, Dungeon Delve, Sand Sculptor, Pet Hotel Tycoon, Island Hopper, Burger Rush, Rocket Rumble, Crowd Runner, Snowball Fight, Sculpt & Sell, Doubloon Dive, Slice & Serve, Marble Rush. Draft: The Caretaker y Rooftop Garden. Slice & Serve y Marble Rush vuelven a aparecer (total 25 -> 27). Lista My Games ('All data from last 30 days'): PLAYS 32 / REVENUE 0 $ sumando celdas visibles (Paper Soccer 21, Scribble Striker Menus nuevos 8, Slice & Serve 3; 24 celdas PLAYS sin datos, 25 celdas REVENUE $0 y 2 sin datos); alcance distinto al de la ficha."
   }
 }
