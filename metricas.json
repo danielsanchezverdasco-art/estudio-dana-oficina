@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:00:00+01:00",
+  "actualizado": "2026-12-28T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
     "mesActual": "2026-12",
@@ -8,7 +8,7 @@
       "playgama": null,
       "youtube": null
     },
-    "nota": "Playgama 27/12 10:57-11:00 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again; lista re-verificada tras recargar): 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible). Totales solo la ficha Qualification (Paper Soccer): 295 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3. Frente al 26/12 (288/93/93/0,05 $): +7 lanzamientos, partidas y cualificadas sin cambio. Lista My Games ('All data from the last 30 days'): PLAYS 28 (Paper Soccer 20 + Scribble Striker Menus nuevos 5 + Slice & Serve 3; 24 celdas sin datos) y REVENUE 0 $ (25 celdas $0, Draft sin datos); alcance distinto al de la ficha. No es total mensual. YouTube: sin datos, Studio sin canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
+    "nota": "Playgama 28/12 10:57-11:01 (sesion ya iniciada, solo lectura, sin pulsar Claim/boost/Publish again; lista re-verificada tras recargar): 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible). Totales solo la ficha Qualification (Paper Soccer): 296 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3. Frente al 27/12 (295/93/93/0,05 $): +1 lanzamiento, partidas y cualificadas sin cambio. Lista My Games ('All data from the last 30 days'): PLAYS 27 (Paper Soccer 20 + Scribble Striker Menus nuevos 4 + Slice & Serve 3; 24 celdas sin datos) y REVENUE 0 $ (25 celdas $0, Draft sin datos); alcance distinto al de la ficha. No es total mensual. YouTube: sin datos, Studio sin canal Dana Games y @danagamesoficial 404 tambien hoy; mes sin cerrar. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
@@ -97,7 +97,7 @@
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "30 dias restantes",
+      "sandboxDias": "29 dias restantes",
       "objetivosSandbox": {
         "partidasCualificadas": "93/100",
         "tiempoMedio": "3:05",
@@ -106,10 +106,10 @@
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 295,
+      "lanzamientos": 296,
       "partidas": 93,
       "tiempoMedioJuegoSeg": 186,
-      "notaTiempoMedio": "27/12 panel developer (Qualification, 'Paper Soccer'): 30 dias restantes, 295 lanzamientos, 93 partidas, 93/100 cualificadas, media cualificacion 3:05 (objetivo 5:00), media real 3m 6s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $, likes/dislikes 6/3. Sin aviso de moderacion en la ficha. Frente al 26/12: lanzamientos 288 -> 295, partidas 93 y cualificadas 93/100 sin cambio (faltan 7), dias 31 -> 30. Campana social del boost ya Done (Past campaigns 1, Shared posts 2, ~21 gameplays delivered; el 26/12 estaba Running ~19/~100 hasta el 27/12). Boost usado; '2 of 2 left'. Lista (30 dias): PLAYS 20, REVENUE 0 $ (alcance distinto al de la ficha).",
+      "notaTiempoMedio": "28/12 panel developer (Qualification, 'Paper Soccer'): 29 dias restantes, 296 lanzamientos, 93 partidas, 93/100 cualificadas, media cualificacion 3:05 (objetivo 5:00), media real 3m 6s, anuncios 0.19, objetivos pendientes 3, Daily 0.05 $, likes/dislikes 6/3. Sin aviso de moderacion en la ficha. Frente al 27/12: lanzamientos 295 -> 296, partidas 93 y cualificadas 93/100 sin cambio (faltan 7), dias 30 -> 29. Campana social del boost sigue Done (Past campaigns 1, Shared posts 2, ~21 gameplays delivered). Boost usado; '2 of 2 left'. Lista (30 dias): PLAYS 20, REVENUE 0 $ (alcance distinto al de la ficha).",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.19,
@@ -253,7 +253,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "27/12 panel developer: Draft como 'The Caretaker', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "28/12 panel developer: Draft como 'The Caretaker', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
     },
     {
       "id": "rooftop-garden",
@@ -281,7 +281,7 @@
       "dislikes": null,
       "ingresosUSD": null,
       "starterBoost": null,
-      "notaTiempoMedio": "27/12 panel developer: Draft como 'Rooftop Garden', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
+      "notaTiempoMedio": "28/12 panel developer: Draft como 'Rooftop Garden', PLAYS sin datos, REVENUE sin datos. Sin metricas ni avisos."
     },
     {
       "id": "sneak-out",
@@ -848,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio 27/12: Dana Games no aparece entre los canales de la cuenta; el selector muestra 'ASI CAMBIO' (@AsiCambioTV, 9 suscriptores) y 'ROASTED LIVE' (@RoastedLiveClips, 7 suscriptores), ninguno es Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy. Sin cifras de suscriptores, vistas ni Shorts de Dana Games; shortsPublicados sigue sin datos de Studio. Pendiente aclarar con Daniel el canal.",
+  "notaYoutube": "YouTube Studio 28/12: Dana Games no aparece entre los canales de la cuenta; el selector muestra 'ASI CAMBIO' (@AsiCambioTV, 11 suscriptores) y 'ROASTED LIVE' (@RoastedLiveClips, 7 suscriptores), ninguno es Dana Games. La pagina publica @danagamesoficial devolvio 404 tambien hoy. Sin cifras de suscriptores, vistas ni Shorts de Dana Games; shortsPublicados sigue sin datos de Studio. Pendiente aclarar con Daniel el canal.",
   "totalesPanel": {
     "juegosEnTotal": 27,
     "juegosEnSandbox": 1,
     "juegosUnpublished": 24,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 295,
+    "lanzamientos": 296,
     "partidas": 93,
     "partidasCualificadas": 93,
     "ingresosDailyEarnedUSD": 0.05,
-    "nota": "27/12 (lectura 10:57-11:00, sesion directa, solo lectura, lista re-verificada tras recargar): 27 juegos, 1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible, sin avisos de moderacion visibles en lista ni en la ficha de Paper Soccer (no se abrieron fichas Unpublished/Draft). Totales de arriba = SOLO la ficha Qualification: 295 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3 (26/12: 288/93/93/0,05 $; +7 lanzamientos, partidas sin cambio). Paper Soccer: 93/100 (faltan 7), media 3:05, anuncios 0,19, Daily 0,05 $, 30 dias restantes, campana del boost ya Done (~21 gameplays delivered), boost usado ('2 of 2 left'). Unpublished (24) con nombres de panel de hoy: Heli Rescue Heroes, Lifeboat Rescue, Giant Crane, Vecinos: El Reality v2, Desenfunda y Dispara, Torre de Vecinos, Scribble Striker v2, Sneak Out, Monster Merge, Dance Dash, Scribble Striker - Menus nuevos, Garden Dash, Dungeon Delve, Sand Jam, Pet Vet, Island Tribe, Burger Boss, Rocket Rescue, Crowd Clash, Snowball Fight, Sculpt & Reveal, Doubloon Rush, Slice & Serve, Marble Rush. Draft: The Caretaker y Rooftop Garden. Lista My Games ('All data from the last 30 days'): PLAYS 28 / REVENUE 0 $ sumando celdas visibles (Paper Soccer 20, Scribble Striker Menus nuevos 5, Slice & Serve 3; 24 celdas PLAYS sin datos, 25 celdas REVENUE $0 y 2 sin datos); alcance distinto al de la ficha."
+    "nota": "28/12 (lectura 10:57-11:01, sesion directa, solo lectura, lista re-verificada tras recargar): 27 juegos, 1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible, sin avisos de moderacion visibles en lista ni en la ficha de Paper Soccer (no se abrieron fichas Unpublished/Draft). Totales de arriba = SOLO la ficha Qualification: 296 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3 (27/12: 295/93/93/0,05 $; +1 lanzamiento, partidas sin cambio). Paper Soccer: 93/100 (faltan 7), media 3:05, anuncios 0,19, Daily 0,05 $, 29 dias restantes, campana del boost sigue Done (~21 gameplays delivered), boost usado ('2 of 2 left'). Unpublished (24) con nombres de panel de hoy: Heli Rescue Heroes, Lifeboat Rescue, Giant Crane, Vecinos: El Reality v2, Desenfunda y Dispara, Torre de Vecinos, Scribble Striker v2, Sneak Out, Monster Merge, Dance Dash, Scribble Striker - Menus nuevos, Garden Dash, Dungeon Delve, Sand Jam, Pet Vet, Island Tribe, Burger Boss, Rocket Rescue, Crowd Clash, Snowball Fight, Sculpt & Reveal, Doubloon Rush, Slice & Serve, Marble Rush. Draft: The Caretaker y Rooftop Garden. Lista My Games ('All data from the last 30 days'): PLAYS 27 / REVENUE 0 $ sumando celdas visibles (Paper Soccer 20, Scribble Striker Menus nuevos 4, Slice & Serve 3; 24 celdas PLAYS sin datos, 25 celdas REVENUE $0 y 2 sin datos); alcance distinto al de la ficha."
   }
 }
