@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:00:00+01:00",
+  "updatedAt": "2026-12-28T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "27/12: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Totales solo Qualification 295 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily (26/12: 288/93/93/0,05 $); Paper Soccer 93 partidas, 93/100 (faltan 7), 30 dias, campana del boost Done. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
+      "tarea": "28/12: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Totales solo Qualification 296 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily (27/12: 295/93/93/0,05 $); Paper Soccer 93 partidas, 93/100 (faltan 7), 29 dias, campana del boost Done. YouTube: Studio sin Dana Games; @danagamesoficial 404 tambien hoy.",
       "estado": "en curso",
       "desde": null
     },
