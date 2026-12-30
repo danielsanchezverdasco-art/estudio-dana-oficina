@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T11:00:00+01:00",
+  "actualizado": "2026-12-30T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
     "mesActual": "2026-12",
@@ -8,7 +8,7 @@
       "playgama": null,
       "youtube": null
     },
-    "nota": "Playgama 29/12 10:58-11:15 (solo lectura, lista recargada y re-verificada): 25 juegos visibles (1 Qualification, 22 Unpublished, 2 Draft, 0 catalogo, 0 revision); el 28/12 eran 27 (1/24/2) con otros nombres Unpublished/Draft; hoy son variantes Paper Soccer/Flick, se registra lo leido sin explicar el cambio. Totales solo Qualification (Paper Soccer): 296 lanzamientos, 93 partidas, 93 cualificadas, 0,05 $ Daily, likes/dislikes 6/3, sin cambio frente al 28/12. Lista: PLAYS 24 (Paper Soccer 20 + Scribble Soccer: Menus 4; 23 sin datos), REVENUE 0 $ (23 celdas $0, 2 Draft sin datos). No es total mensual. YouTube sin datos: Studio sin Dana Games y @danagamesoficial 404 hoy. Meta 2.500 EUR/mes intacta."
+    "nota": "Playgama 30/12 10:57-11:01 (solo lectura): 27 juegos visibles (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo; 29/12: 25 con otros nombres, se registra lo leido). Paper Soccer: 298 lanzamientos, 94 partidas, 94/100, media 3:04, anuncios 0,19, 0,05 $ Daily, likes/dislikes 6/3, 27 dias (frente 29/12: +2 lanzamientos, +1 partida/cualificada). Lista 30d: 27 plays derivados (Paper Soccer 20 + Scribble Striker Menus 4 + Slice & Serve 3), revenue 0 $. No es total mensual. YouTube sin datos: Studio sin Dana Games y @danagamesoficial 404. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
@@ -97,19 +97,19 @@
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "28 dias restantes",
+      "sandboxDias": "27 dias restantes",
       "objetivosSandbox": {
-        "partidasCualificadas": "93/100",
-        "tiempoMedio": "3:05",
+        "partidasCualificadas": "94/100",
+        "tiempoMedio": "3:04",
         "tiempoMedioObjetivo": "5:00",
         "anunciosPorPartida": 0.19,
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 296,
-      "partidas": 93,
-      "tiempoMedioJuegoSeg": 186,
-      "notaTiempoMedio": "29/12 Qualification: 28 dias, 296 lanzamientos, 93 partidas, 93/100, media 3:05 (objetivo 5:00), real 3m 6s, anuncios 0,19, 3 objetivos pendientes, Daily 0,05 $, likes/dislikes 6/3, sin aviso de moderacion. Frente al 28/12 todo igual salvo dias 29->28 (faltan 7). Campanas Done: Shared posts ~21 gameplays y Starter boost ~5; ninguna Running. Boost usado, 2 of 2 left. Lista PLAYS 20, REVENUE 0 $.",
+      "lanzamientos": 298,
+      "partidas": 94,
+      "tiempoMedioJuegoSeg": 184,
+      "notaTiempoMedio": "30/12 Qualification: 27 dias, 298 lanzamientos, 94 partidas, 94/100, media 3:04 (objetivo 5:00), anuncios 0,19, 3 objetivos pendientes, Daily 0,05 $, likes/dislikes 6/3, sin aviso de moderacion. Frente 29/12: +2 lanzamientos, +1 partida/cualificada (faltan 6), dias 28->27. Campanas pasadas 2, ninguna activa. Lista 30d PLAYS 20, REVENUE 0 $.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.19,
@@ -848,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio 29/12: sin canal Dana Games; selector: ASI CAMBIO (@AsiCambioTV, 11 subs) y ROASTED LIVE (@RoastedLiveClips, 9 subs; 28/12: 7). @danagamesoficial 404 tambien hoy. Sin suscriptores, vistas ni Shorts de Dana Games.",
+  "notaYoutube": "YouTube Studio 30/12: sin canal Dana Games; selector: ASI CAMBIO (@AsiCambioTV, 11 subs) y ROASTED LIVE (@RoastedLiveClips, 10 subs; 29/12: 9). @danagamesoficial 404 tambien hoy. Sin datos Dana Games.",
   "totalesPanel": {
-    "juegosEnTotal": 25,
+    "juegosEnTotal": 27,
     "juegosEnSandbox": 1,
-    "juegosUnpublished": 22,
+    "juegosUnpublished": 24,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 296,
-    "partidas": 93,
-    "partidasCualificadas": 93,
+    "lanzamientos": 298,
+    "partidas": 94,
+    "partidasCualificadas": 94,
     "ingresosDailyEarnedUSD": 0.05,
-    "nota": "29/12 lectura 10:58-11:15 solo lectura: 25 juegos (1 Qualification, 22 Unpublished, 2 Draft, 0 catalogo, 0 revision). 28/12: 27 con otros nombres. Aviso lista: moderacion sigue en fiestas, novedades pausadas hasta 12 enero, New Year boost activo. Sin avisos por juego. Totales solo Qualification 296/93/93/0,05 $, likes 6/3, sin cambio. Paper Soccer 93/100, media 3:05, anuncios 0,19, 28 dias, campanas Done. Unpublished (22): Paper Soccer: Duels, Flick & Score, Penalty Flick, Paper Soccer: Penalties, Flick Soccer: World Cup, Penalty Kick Challenge, Flick Goal, Paper Soccer: AI, Blocked!, Paper Soccer: Classic, Goal in One, Paper Soccer: Blocked, Paper Soccer: League, Paper Soccer: Tournament, Paper Soccer: Arcade, Paper Soccer: Champions, Scribble Soccer, Flick Soccer, Paper Soccer: Blitz, Paper Soccer: Season, Paper Soccer: World Cup, Scribble Soccer: Menus. Draft: Flick Goal: Duels, Paper Soccer: Flick Duels. Lista PLAYS 24 / REVENUE 0 $."
+    "nota": "30/12 10:57-11:01 solo lectura: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Paper Soccer 298/94/94, 94/100, media 3:04, anuncios 0,19, 27 dias, 0,05 $, likes 6/3. Otros con plays 30d: Scribble Striker Menus 4 (8 lanzamientos, media 4m56s, 1,00 anuncios), Slice & Serve 3. Lista 27 plays derivados / revenue 0 $."
   }
 }
