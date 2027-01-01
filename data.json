@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:00:00+01:00",
+  "updatedAt": "2027-01-01T11:00:00+01:00",
   "kpis": {
     "facturacionTotal": null,
     "facturacionMes": null,
-    "partidas": 87,
+    "partidas": 88,
     "ingresosPorMilPartidas": null,
     "publicados": 0,
     "publicadosMeta": 200,
@@ -47,7 +47,7 @@
       "estado": "desarrollo",
       "portada": "cover.scribble-striker",
       "facturacion": 0.05,
-      "partidas": 87,
+      "partidas": 88,
       "vistas": null
     },
     {
@@ -1147,7 +1147,7 @@
     },
     {
       "equipo": "Juegos nuevos en el panel",
-      "tarea": "31/12: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Paper Soccer ficha 265 lanzamientos, 87 partidas, 86/100, 0,05 $ Daily, 26 dias, retencion D1/D7 0%. YouTube sin Dana Games; @danagamesoficial 404.",
+      "tarea": "01/01: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Paper Soccer ficha 266 lanzamientos, 88 partidas, 88/100, Daily Earned 0,05 $, 25 dias, retencion D1/D7 0%. YouTube sin Dana Games; @danagamesoficial 404.",
       "estado": "en curso",
       "desde": null
     },
