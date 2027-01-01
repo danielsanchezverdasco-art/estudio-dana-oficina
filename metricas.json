@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-31T11:00:00+01:00",
+  "actualizado": "2027-01-01T11:00:00+01:00",
   "meta": {
     "objetivoMensualEUR": 2500,
-    "mesActual": "2026-12",
+    "mesActual": "2027-01",
     "ingresosMesEUR": null,
     "fuentes": {
       "playgama": null,
       "youtube": null
     },
-    "nota": "Playgama 31/12 10:58-11:00 (solo lectura): 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible). Paper Soccer ficha Performance: 265 lanzamientos, 87 partidas, 86/100, media 3:06-3:07, anuncios 0,19, 0,05 $ Daily, likes/dislikes 6/3, 26 dias, retencion D1/D7 0%. OJO: cifras de ficha menores que las registradas el 30/12 (298/94/94): el panel muestra alcances/ventanas distintos segun pantalla; se registra lo leido hoy sin afirmar bajada real. Lista 30d: Paper Soccer 21 plays (17 en primera carga), Scribble Striker Menus 4, Slice & Serve 3 = 28 plays derivados, revenue 0 $. YouTube sin datos: Studio sin Dana Games y @danagamesoficial 404. Meta 2.500 EUR/mes intacta."
+    "nota": "Playgama 01/01/2027 10:58-11:00 (solo lectura): 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo, 0 revision visible). Paper Soccer ficha Overview all time: 266 lanzamientos, 88 partidas, 88/100 cualificadas, media 3:05/5:00, anuncios 0,19/0,30, 3 objetivos pendientes, Daily Earned 0,05 $, likes/dislikes 6/3, 25 dias restantes, retencion D1/D7 0%. Metrics 30d: plays 23, launches 32, media 4m24s, bounce 62,5%; Players y ad impressions no visibles. Lista 30d: Paper Soccer 23 plays, Scribble Striker Menus 4, Slice & Serve 3 = 30 plays derivados, revenue 0 $. Moderacion: el panel dice que continua en fiestas (pagos algo mas lentos); aviso New Year boost hasta 11/01, no reclamado. YouTube sin datos: Studio sin Dana Games y @danagamesoficial 404. Meta 2.500 EUR/mes intacta."
   },
   "juegos": [
     {
@@ -97,19 +97,19 @@
       "titulo": "Paper Soccer",
       "estado": "sandbox",
       "panel": "https://developer.playgama.com/applications/game/cmwjolg5v00s0jy0izncjeyol",
-      "sandboxDias": "26 dias restantes",
+      "sandboxDias": "25 dias restantes",
       "objetivosSandbox": {
-        "partidasCualificadas": "86/100",
-        "tiempoMedio": "3:06",
+        "partidasCualificadas": "88/100",
+        "tiempoMedio": "3:05",
         "tiempoMedioObjetivo": "5:00",
         "anunciosPorPartida": 0.19,
         "anunciosPorPartidaObjetivo": 0.3,
         "objetivosPendientes": 3
       },
-      "lanzamientos": 265,
-      "partidas": 87,
-      "tiempoMedioJuegoSeg": 187,
-      "notaTiempoMedio": "31/12 Qualification: 26 dias, ficha Performance 265 lanzamientos, 87 partidas, 86/100, media 3m7s (objetivos 3:06/5:00), anuncios 0,19/0,30, 3 objetivos pendientes, Daily 0,05 $, likes/dislikes 6/3. Metrics 30d: Players 85, avg 3m3s, ad impressions 21, retencion D1 0% D7 0%. Cifras menores que 30/12 (298/94/94) por alcance de panel distinto; no afirmar bajada. Lista 30d PLAYS 21, REVENUE 0 $. Past campaigns 2 completadas (Starter boost y Share game, 50 plays entregadas cada una), ninguna activa.",
+      "lanzamientos": 266,
+      "partidas": 88,
+      "tiempoMedioJuegoSeg": 185,
+      "notaTiempoMedio": "01/01 Qualification: 25 dias, ficha Overview all time 266 lanzamientos, 88 partidas, 88/100, media 3m5s (objetivos 3:05/5:00), anuncios 0,19/0,30, 3 objetivos pendientes, Daily Earned 0,05 $, likes/dislikes 6/3. Metrics 30d: plays 23, launches 32, media 4m24s, bounce 62,5%, retencion D1 0% D7 0%; Players/ad impressions no visibles. Lista 30d PLAYS 23, REVENUE 0 $. Past campaigns 2: Free starter boost 30/12-01/01 4 plays 0,05 $; Share boost 0 plays 0 $. Ninguna activa visible.",
       "retencionDia1": null,
       "retencionDia7": null,
       "anunciosPorPartida": 0.19,
@@ -117,7 +117,7 @@
       "likes": 6,
       "dislikes": 3,
       "ingresosUSD": 0.05,
-      "starterBoost": "campana completada, 50 plays entregadas (Past campaigns 2)"
+      "starterBoost": "campana completada (Past campaigns 2; Free starter 4 plays, Share 0)"
     },
     {
       "id": "vecinos-el-reality-v2",
@@ -848,17 +848,17 @@
     }
   ],
   "videos": [],
-  "notaYoutube": "YouTube Studio 31/12: sin canal Dana Games; selector: ASI CAMBIO (@AsiCambioTV, 11 subs) y ROASTED LIVE (@RoastedLiveClips, 10 subs). @danagamesoficial 404 tambien hoy. Sin datos Dana Games.",
+  "notaYoutube": "YouTube Studio 01/01: sin canal Dana Games; selector: ASI CAMBIO (@AsiCambioTV, 11 subs) y ROASTED LIVE (@RoastedLiveClips, 11 subs). @danagamesoficial 404 tambien hoy. Sin datos Dana Games.",
   "totalesPanel": {
     "juegosEnTotal": 27,
     "juegosEnSandbox": 1,
     "juegosUnpublished": 24,
     "juegosSoloDraft": 2,
     "juegosEnCatalogo": 0,
-    "lanzamientos": 265,
-    "partidas": 87,
-    "partidasCualificadas": 86,
+    "lanzamientos": 266,
+    "partidas": 88,
+    "partidasCualificadas": 88,
     "ingresosDailyEarnedUSD": 0.05,
-    "nota": "31/12 10:58-11:00 solo lectura: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Paper Soccer ficha 265/87/86, 86/100, media 3:06, anuncios 0,19, 26 dias, 0,05 $, likes 6/3, retencion D1/D7 0%. Alcance distinto al registrado 30/12, no comparable directo. Lista 30d 28 plays derivados / revenue 0 $."
+    "nota": "01/01 10:58-11:00 solo lectura: 27 juegos (1 Qualification, 24 Unpublished, 2 Draft, 0 catalogo). Paper Soccer ficha all time 266/88/88, 88/100, media 3:05, anuncios 0,19, 25 dias, Daily Earned 0,05 $, likes 6/3, retencion D1/D7 0%. Lista 30d 30 plays derivados / revenue 0 $. Moderacion continua en fiestas segun banner."
   }
 }
